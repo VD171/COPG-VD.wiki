@@ -1,0 +1,21 @@
+**Languages:** [English](CODE_OF_CONDUCT) | [العربية](ar-CODE_OF_CONDUCT) | [Čeština](cs-CODE_OF_CONDUCT) | [Deutsch](de-CODE_OF_CONDUCT) | [Español](es-CODE_OF_CONDUCT) | [فارسی](fa-CODE_OF_CONDUCT) | [Français](fr-CODE_OF_CONDUCT) | [हिन्दी](hi-CODE_OF_CONDUCT) | [Bahasa Indonesia](in-CODE_OF_CONDUCT) | [Italiano](it-CODE_OF_CONDUCT) | [日本語](ja-CODE_OF_CONDUCT) | [한국어](ko-CODE_OF_CONDUCT) | [Nederlands](nl-CODE_OF_CONDUCT) | Polski | [Português](pt-CODE_OF_CONDUCT) | [Русский](ru-CODE_OF_CONDUCT) | [Svenska](sv-CODE_OF_CONDUCT) | [ไทย](th-CODE_OF_CONDUCT) | [Türkçe](tr-CODE_OF_CONDUCT) | [Tiếng Việt](vi-CODE_OF_CONDUCT) | [中文](zh-CODE_OF_CONDUCT)
+
+---
+
+# Kodeks postępowania
+
+Chcemy, aby COPG-VD był przyjaznym projektem. Bądź pełen szacunku, zakładaj dobre intencje i utrzymuj
+dyskusje techniczne i konstruktywne.
+
+- Bądź życzliwy. Żadnego nękania, ataków osobistych ani dyskryminacji.
+- Krytykuj pomysły i kod, nie ludzi.
+- Pomagaj nowicjuszom; każdy kiedyś był nowy.
+
+Niedopuszczalne zachowanie można zgłosić prywatnie do opiekuna (zobacz [SECURITY.md](pl-SECURITY)
+po kontakt). Opiekunowie mogą usuwać komentarze, commity, zgłoszenia i wkłady, które
+naruszają ten kodeks, oraz mogą banować recydywistów.
+
+To skondensowana, odpowiednia dla projektu adaptacja ducha Contributor
+Covenant.
+
+*Ta dokumentacja została wygenerowana z Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane - zobacz [CONTRIBUTING.md](pl-CONTRIBUTING).*

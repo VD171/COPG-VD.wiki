@@ -1,0 +1,21 @@
+**Languages:** [English](CODE_OF_CONDUCT) | [العربية](ar-CODE_OF_CONDUCT) | [Čeština](cs-CODE_OF_CONDUCT) | Deutsch | [Español](es-CODE_OF_CONDUCT) | [فارسی](fa-CODE_OF_CONDUCT) | [Français](fr-CODE_OF_CONDUCT) | [हिन्दी](hi-CODE_OF_CONDUCT) | [Bahasa Indonesia](in-CODE_OF_CONDUCT) | [Italiano](it-CODE_OF_CONDUCT) | [日本語](ja-CODE_OF_CONDUCT) | [한국어](ko-CODE_OF_CONDUCT) | [Nederlands](nl-CODE_OF_CONDUCT) | [Polski](pl-CODE_OF_CONDUCT) | [Português](pt-CODE_OF_CONDUCT) | [Русский](ru-CODE_OF_CONDUCT) | [Svenska](sv-CODE_OF_CONDUCT) | [ไทย](th-CODE_OF_CONDUCT) | [Türkçe](tr-CODE_OF_CONDUCT) | [Tiếng Việt](vi-CODE_OF_CONDUCT) | [中文](zh-CODE_OF_CONDUCT)
+
+---
+
+# Verhaltenskodex
+
+Wir möchten, dass COPG-VD ein einladendes Projekt ist. Seien Sie respektvoll, nehmen Sie guten Willen an und halten Sie
+Diskussionen technisch und konstruktiv.
+
+- Seien Sie freundlich. Keine Belästigung, keine persönlichen Angriffe, keine Diskriminierung.
+- Kritisieren Sie Ideen und Code, nicht Menschen.
+- Helfen Sie Neulingen; jeder war einmal neu.
+
+Inakzeptables Verhalten kann privat an den Maintainer gemeldet werden (Kontakt siehe [SECURITY.md](de-SECURITY)).
+Maintainer dürfen Kommentare, Commits, Issues und Beiträge entfernen, die
+gegen diesen Kodex verstoßen, und dürfen Wiederholungstäter sperren.
+
+Dies ist eine verdichtete, projektgerechte Anpassung des Geistes des Contributor
+Covenant.
+
+*Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen - siehe [CONTRIBUTING.md](de-CONTRIBUTING).*

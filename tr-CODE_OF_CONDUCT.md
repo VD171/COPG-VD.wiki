@@ -1,0 +1,20 @@
+**Languages:** [English](CODE_OF_CONDUCT) | [العربية](ar-CODE_OF_CONDUCT) | [Čeština](cs-CODE_OF_CONDUCT) | [Deutsch](de-CODE_OF_CONDUCT) | [Español](es-CODE_OF_CONDUCT) | [فارسی](fa-CODE_OF_CONDUCT) | [Français](fr-CODE_OF_CONDUCT) | [हिन्दी](hi-CODE_OF_CONDUCT) | [Bahasa Indonesia](in-CODE_OF_CONDUCT) | [Italiano](it-CODE_OF_CONDUCT) | [日本語](ja-CODE_OF_CONDUCT) | [한국어](ko-CODE_OF_CONDUCT) | [Nederlands](nl-CODE_OF_CONDUCT) | [Polski](pl-CODE_OF_CONDUCT) | [Português](pt-CODE_OF_CONDUCT) | [Русский](ru-CODE_OF_CONDUCT) | [Svenska](sv-CODE_OF_CONDUCT) | [ไทย](th-CODE_OF_CONDUCT) | Türkçe | [Tiếng Việt](vi-CODE_OF_CONDUCT) | [中文](zh-CODE_OF_CONDUCT)
+
+---
+
+# Davranış Kuralları
+
+COPG-VD'nin misafirperver bir proje olmasını istiyoruz. Saygılı olun, iyi niyet varsayın ve
+tartışmaları teknik ve yapıcı tutun.
+
+- Nazik olun. Taciz, kişisel saldırı veya ayrımcılık yok.
+- İnsanları değil, fikirleri ve kodu eleştirin.
+- Yeni gelenlere yardım edin; herkes bir zamanlar yeniydi.
+
+Kabul edilemez davranışlar, yöneticiye özel olarak bildirilebilir (iletişim için bkz.
+[SECURITY.md](tr-SECURITY)). Yöneticiler bu kuralları ihlal eden yorumları, commit'leri,
+konuları (issue) ve katkıları kaldırabilir ve tekrar eden ihlalcileri yasaklayabilir.
+
+Bu, Contributor Covenant'ın ruhunun özlü, projeye uygun bir uyarlamasıdır.
+
+*Bu belge Claude (Anthropic) ile oluşturulmuş ve VD171 tarafından sürdürülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır - bkz. [CONTRIBUTING.md](tr-CONTRIBUTING).*

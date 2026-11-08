@@ -1,0 +1,40 @@
+**Languages:** English | [العربية](ar-SECURITY) | [Čeština](cs-SECURITY) | [Deutsch](de-SECURITY) | [Español](es-SECURITY) | [فارسی](fa-SECURITY) | [Français](fr-SECURITY) | [हिन्दी](hi-SECURITY) | [Bahasa Indonesia](in-SECURITY) | [Italiano](it-SECURITY) | [日本語](ja-SECURITY) | [한국어](ko-SECURITY) | [Nederlands](nl-SECURITY) | [Polski](pl-SECURITY) | [Português](pt-SECURITY) | [Русский](ru-SECURITY) | [Svenska](sv-SECURITY) | [ไทย](th-SECURITY) | [Türkçe](tr-SECURITY) | [Tiếng Việt](vi-SECURITY) | [中文](zh-SECURITY)
+
+---
+
+# Security Policy
+
+COPG-VD runs as root and is injected into app processes through Zygisk. We take security
+seriously.
+
+## Reporting a vulnerability
+
+- **Site:** https://vd171.ru
+- **Site:** https://vd.priv8.ru
+- **Issues:** https://github.com/VD171/COPG-VD/issues
+- **GitHub:** [@VD171](https://github.com/VD171)
+- **XDA-Developers:** [@VD171](https://xdaforums.com/m/vd171.4699873/)
+- **XDA thread:** https://xdaforums.com/t/COPG-VD.4807698/
+- **Telegram:** [@VD_Priv8](https://t.me/VD_Priv8)
+- **Telegram:** [@Priv8_VD](https://t.me/Priv8_VD)
+- **Discord:** [@VD.Priv8](https://discord.com/users/1296831918989639721)
+- **E-mail:** vd.priv8@pm.me
+
+Include a clear description and, if possible, steps to reproduce. We will respond as soon
+as we can and credit you if you wish.
+
+## Scope notes
+
+- The configuration lives at `/data/adb/COPG-VD.json`, readable only by root. The module
+  reads it from the injected process through a dedicated SELinux rule it ships itself; it
+  holds no credentials or passphrases.
+- The spoofing hooks are attached to live apps and are null-checked so a malformed profile
+  degrades gracefully instead of crashing the app.
+- There is **no telemetry and no network** except the optional profile fetch, which
+  downloads a public Pixel profile over HTTPS from
+  [github.com/VictorGabriel7Dev/build.prop](https://github.com/VictorGabriel7Dev/build.prop)
+  using the module's own bundled downloader, not a `curl`/`wget` from `PATH`.
+- Every prebuilt binary and library is traceable to a pinned public upstream and is built
+  in CI from source you can inspect.
+
+*This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome - see [CONTRIBUTING.md](CONTRIBUTING).*

@@ -1,0 +1,40 @@
+**Languages:** [English](SECURITY) | [العربية](ar-SECURITY) | Čeština | [Deutsch](de-SECURITY) | [Español](es-SECURITY) | [فارسی](fa-SECURITY) | [Français](fr-SECURITY) | [हिन्दी](hi-SECURITY) | [Bahasa Indonesia](in-SECURITY) | [Italiano](it-SECURITY) | [日本語](ja-SECURITY) | [한국어](ko-SECURITY) | [Nederlands](nl-SECURITY) | [Polski](pl-SECURITY) | [Português](pt-SECURITY) | [Русский](ru-SECURITY) | [Svenska](sv-SECURITY) | [ไทย](th-SECURITY) | [Türkçe](tr-SECURITY) | [Tiếng Việt](vi-SECURITY) | [中文](zh-SECURITY)
+
+---
+
+# Bezpečnostní zásady
+
+COPG-VD běží jako root a je injektován do procesů aplikací přes Zygisk. Bezpečnost bereme
+vážně.
+
+## Nahlášení zranitelnosti
+
+- **Site:** https://vd171.ru
+- **Site:** https://vd.priv8.ru
+- **Issues:** https://github.com/VD171/COPG-VD/issues
+- **GitHub:** [@VD171](https://github.com/VD171)
+- **XDA-Developers:** [@VD171](https://xdaforums.com/m/vd171.4699873/)
+- **XDA thread:** https://xdaforums.com/t/COPG-VD.4807698/
+- **Telegram:** [@VD_Priv8](https://t.me/VD_Priv8)
+- **Telegram:** [@Priv8_VD](https://t.me/Priv8_VD)
+- **Discord:** [@VD.Priv8](https://discord.com/users/1296831918989639721)
+- **E-mail:** vd.priv8@pm.me
+
+Přiložte jasný popis a, pokud možno, kroky k reprodukci. Odpovíme co nejdříve a uvedeme vás
+jako autora, pokud si to přejete.
+
+## Poznámky k rozsahu
+
+- Konfigurace leží v `/data/adb/COPG-VD.json`, čitelná pouze rootem. Modul ji čte z
+  injektovaného procesu přes dedikované SELinux pravidlo, které si sám přináší; nedrží
+  žádné přihlašovací údaje ani přístupové fráze.
+- Spoofing hooky jsou připojeny k živým aplikacím a mají kontrolu na null, takže poškozený
+  profil elegantně degraduje místo pádu aplikace.
+- Neexistuje **žádná telemetrie a žádná síť** kromě volitelného stažení profilu, které
+  stáhne veřejný profil Pixelu přes HTTPS z
+  [github.com/VictorGabriel7Dev/build.prop](https://github.com/VictorGabriel7Dev/build.prop)
+  pomocí vlastního přibaleného downloaderu modulu, ne `curl`/`wget` z `PATH`.
+- Každý předkompilovaný binární soubor a knihovna je dohledatelný k připnutému veřejnému
+  upstreamu a je sestaven v CI ze zdrojového kódu, který si můžete prohlédnout.
+
+*Tato dokumentace byla vygenerována pomocí Claude (Anthropic) a je udržována VD171. Opravy a vylepšení jsou vítány - viz [CONTRIBUTING.md](cs-CONTRIBUTING).*
