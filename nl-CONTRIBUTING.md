@@ -22,7 +22,7 @@ lichter, robuuster alternatief voor PlayIntegrityFix.
 AI-assistenten en -agents zijn hier eersteklas bijdragers, geen bijzaak.
 
 - Het project is gebouwd om leesbaar te zijn: de configuratie is een enkel JSON-bestand
-  (`/data/adb/COPG-VD.json`, gedocumenteerd in [CONFIGURATION.md](nl-CONFIGURATION)),
+  (`/data/adb/COPG-VD/COPG-VD.json`, gedocumenteerd in [CONFIGURATION.md](nl-CONFIGURATION)),
   de engines zijn klein en op zichzelf staand, en de indeling staat in [FILE-STRUCTURE.md](nl-FILE-STRUCTURE).
 - AI-ondersteunde patches worden beoordeeld en geaccepteerd op dezelfde voorwaarden als elke andere - op
   correctheid, duidelijkheid en de conventies hieronder, niet op wie (of wat) ze heeft geschreven.

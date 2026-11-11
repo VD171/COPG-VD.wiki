@@ -24,7 +24,7 @@ AI asistanları ve ajanları burada birinci sınıf katkıda bulunanlardır, son
 bir şey değil.
 
 - Proje okunabilir olacak şekilde inşa edilmiştir: yapılandırma tek bir JSON dosyasıdır
-  (`/data/adb/COPG-VD.json`, [CONFIGURATION.md](tr-CONFIGURATION) içinde belgelenmiş),
+  (`/data/adb/COPG-VD/COPG-VD.json`, [CONFIGURATION.md](tr-CONFIGURATION) içinde belgelenmiş),
   motorlar küçük ve kendi kendine yeterlidir ve düzen [FILE-STRUCTURE.md](tr-FILE-STRUCTURE)
   içindedir.
 - AI destekli yamalar, herhangi bir diğeriyle aynı koşullarda incelenir ve kabul edilir -

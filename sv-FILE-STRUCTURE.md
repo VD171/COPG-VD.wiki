@@ -62,8 +62,8 @@ COPG-VD/
 
 ## Runtime-konfigurationen (inte i repot)
 
-`/data/adb/COPG-VD.json` på enheten håller profilen och inställningarna (se
-[CONFIGURATION.md](sv-CONFIGURATION)). Den committas aldrig; `module/COPG-VD.json.example`
-är mallen.
+`/data/adb/COPG-VD/` på enheten är modulens egen katalog: `COPG-VD.json` håller profilen
+och inställningarna (se [CONFIGURATION.md](sv-CONFIGURATION)), tillsammans med `update.log`, `update.state` och
+`update.status`. Konfigurationen committas aldrig; `module/COPG-VD.json.example` är mallen.
 
 *Den här dokumentationen genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar är välkomna - se [../CONTRIBUTING.md](sv-CONTRIBUTING).*
