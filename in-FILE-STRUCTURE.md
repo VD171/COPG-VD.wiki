@@ -68,3 +68,9 @@ profil dan pengaturan (lihat [CONFIGURATION.md](in-CONFIGURATION)), bersama `upd
 adalah templatnya.
 
 *Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan sangat diterima - lihat [../CONTRIBUTING.md](in-CONTRIBUTING).*
+
+<!-- doc-footer -->
+
+---
+
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING)._

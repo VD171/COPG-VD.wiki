@@ -76,3 +76,9 @@ ke dalam softloop. Oleh karena itu grup version nonaktif secara default dan diku
 [USER-GUIDE.md](in-USER-GUIDE#the-android-version-trap).
 
 *Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan sangat diterima - lihat [../CONTRIBUTING.md](in-CONTRIBUTING).*
+
+<!-- doc-footer -->
+
+---
+
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING)._

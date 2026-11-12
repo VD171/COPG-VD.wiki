@@ -78,3 +78,9 @@ thoại vào một softloop. Nhóm version do đó tắt theo mặc định và 
 [USER-GUIDE.md](vi-USER-GUIDE#the-android-version-trap).
 
 *Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Các chỉnh sửa và cải tiến đều được hoan nghênh - xem [../CONTRIBUTING.md](vi-CONTRIBUTING).*
+
+<!-- doc-footer -->
+
+---
+
+> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING)._

@@ -67,3 +67,9 @@ COPG-VD/
 `update.status`. Конфигурация никогда не коммитится; `module/COPG-VD.json.example` - это шаблон.
 
 *Эта документация была сгенерирована с Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются - смотрите [../CONTRIBUTING.md](ru-CONTRIBUTING).*
+
+<!-- doc-footer -->
+
+---
+
+> _Эта документация создана с помощью Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются; см. [CONTRIBUTING.md](ru-CONTRIBUTING)._

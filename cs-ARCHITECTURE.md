@@ -74,3 +74,9 @@ Modul čte skutečnou verzi z `/system/build.prop`, nikdy z `getprop`, protože 
 přesně to, co falšuje. Viz past v [USER-GUIDE.md](cs-USER-GUIDE#the-android-version-trap).
 
 *Tato dokumentace byla vygenerována pomocí Claude (Anthropic) a je udržována VD171. Opravy a vylepšení jsou vítány - viz [../CONTRIBUTING.md](cs-CONTRIBUTING).*
+
+<!-- doc-footer -->
+
+---
+
+> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány; viz [CONTRIBUTING.md](cs-CONTRIBUTING)._

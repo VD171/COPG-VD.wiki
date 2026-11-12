@@ -74,3 +74,9 @@ softloop. The version group is therefore off by default and gated behind
 [USER-GUIDE.md](USER-GUIDE#the-android-version-trap).
 
 *This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome - see [../CONTRIBUTING.md](CONTRIBUTING).*
+
+<!-- doc-footer -->
+
+---
+
+> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING)._

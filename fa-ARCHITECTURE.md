@@ -76,3 +76,9 @@ WebUI یا یک بار در هر boot. از downloader همراه خود ماژ�
 [USER-GUIDE.md](fa-USER-GUIDE#the-android-version-trap) ببینید.
 
 *این مستندات با Claude (Anthropic) تولید شده و توسط VD171 نگهداری می‌شود. اصلاحات و بهبودها خوش‌آمدند - [../CONTRIBUTING.md](fa-CONTRIBUTING) را ببینید.*
+
+<!-- doc-footer -->
+
+---
+
+> _این مستندات با Claude (Anthropic) تولید شده و توسط VD171 نگهداری می‌شود. اصلاحات و بهبودها خوش‌آمد است؛ به [CONTRIBUTING.md](fa-CONTRIBUTING) مراجعه کنید._

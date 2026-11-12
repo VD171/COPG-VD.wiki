@@ -67,3 +67,9 @@ i ustawienia (zobacz [CONFIGURATION.md](pl-CONFIGURATION)), obok `update.log`, `
 `update.status`. Konfiguracja nigdy nie jest commitowana; `module/COPG-VD.json.example` to szablon.
 
 *Ta dokumentacja została wygenerowana z Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane - zobacz [../CONTRIBUTING.md](pl-CONTRIBUTING).*
+
+<!-- doc-footer -->
+
+---
+
+> _Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING)._

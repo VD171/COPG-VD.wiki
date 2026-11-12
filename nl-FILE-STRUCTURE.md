@@ -68,3 +68,9 @@ en de instellingen (zie [CONFIGURATION.md](nl-CONFIGURATION)), naast `update.log
 is het sjabloon.
 
 *Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom - zie [../CONTRIBUTING.md](nl-CONTRIBUTING).*
+
+<!-- doc-footer -->
+
+---
+
+> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](nl-CONTRIBUTING)._

@@ -74,3 +74,9 @@ softloop. Поэтому группа версии по умолчанию вы�
 [USER-GUIDE.md](ru-USER-GUIDE#the-android-version-trap).
 
 *Эта документация была сгенерирована с Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются - смотрите [../CONTRIBUTING.md](ru-CONTRIBUTING).*
+
+<!-- doc-footer -->
+
+---
+
+> _Эта документация создана с помощью Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются; см. [CONTRIBUTING.md](ru-CONTRIBUTING)._
