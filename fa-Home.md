@@ -4,7 +4,7 @@
 
 # COPG-VD
 
-COPG-VD یک جعل‌کننده دستگاه است: fingerprint و build دستگاه را بازنویسی می‌کند تا اپ‌ها به‌جای دستگاه واقعی، دستگاهی را که شما انتخاب می‌کنید ببینند.
+  COPG-VD - global device spoofer: spoof your device fingerprint and build.
 
 ## مستندات
 

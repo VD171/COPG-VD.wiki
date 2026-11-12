@@ -4,7 +4,7 @@
 
 # COPG-VD
 
-COPG-VD bir cihaz sahteleyicidir: cihazın fingerprint ve build bilgisini yeniden yazar, böylece uygulamalar gerçek cihaz yerine sizin seçtiğiniz cihazı görür.
+  COPG-VD - global device spoofer: spoof your device fingerprint and build.
 
 ## Belgeler
 

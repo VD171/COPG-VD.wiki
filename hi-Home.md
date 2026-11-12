@@ -4,7 +4,7 @@
 
 # COPG-VD
 
-COPG-VD एक डिवाइस स्पूफर है: यह डिवाइस के fingerprint और build को फिर से लिखता है ताकि ऐप्स असली डिवाइस के बजाय वह डिवाइस देखें जिसे आप चुनते हैं।
+  COPG-VD - global device spoofer: spoof your device fingerprint and build.
 
 ## दस्तावेज़ीकरण
 

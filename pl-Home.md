@@ -4,7 +4,7 @@
 
 # COPG-VD
 
-COPG-VD to spoofer urządzenia: przepisuje fingerprint i build urządzenia, aby aplikacje widziały urządzenie, które wybierzesz, zamiast prawdziwego.
+  COPG-VD - global device spoofer: spoof your device fingerprint and build.
 
 ## Dokumentacja
 

@@ -4,7 +4,7 @@
 
 # COPG-VD
 
-COPG-VD là một trình giả mạo thiết bị: nó ghi lại fingerprint và build của thiết bị để các ứng dụng thấy thiết bị bạn chọn thay vì thiết bị thật.
+  COPG-VD - global device spoofer: spoof your device fingerprint and build.
 
 ## Tài liệu
 

@@ -4,7 +4,7 @@
 
 # COPG-VD
 
-COPG-VD 是一个设备伪装器：它会重写设备的 fingerprint 和 build，让应用看到你选择的设备，而不是真实的设备。
+  COPG-VD - global device spoofer: spoof your device fingerprint and build.
 
 ## 文档
 
