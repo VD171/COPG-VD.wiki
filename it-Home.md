@@ -4,7 +4,7 @@
 
 # COPG-VD
 
-  COPG-VD - global device spoofer: spoof your device fingerprint and build.
+  COPG-VD: global device spoofer: spoof your device fingerprint and build.
 
 ## Documentazione
 
