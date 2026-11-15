@@ -17,4 +17,4 @@ konuları (issue) ve katkıları kaldırabilir ve tekrar eden ihlalcileri yasakl
 
 Bu, Contributor Covenant'ın ruhunun özlü, projeye uygun bir uyarlamasıdır.
 
-*Bu belge Claude (Anthropic) ile oluşturulmuş ve VD171 tarafından sürdürülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır - bkz. [CONTRIBUTING.md](tr-CONTRIBUTING).*
+*Bu belge Claude (Anthropic) ile oluşturulmuş ve VD171 tarafından sürdürülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır: bkz. [CONTRIBUTING.md](tr-CONTRIBUTING).*

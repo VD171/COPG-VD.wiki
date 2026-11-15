@@ -18,4 +18,4 @@
 هذه نسخة مكثّفة ومناسبة للمشروع مقتبسة من روح Contributor
 Covenant.
 
-*تم إنشاء هذه الوثائق باستخدام Claude (Anthropic) وتتم صيانتها بواسطة VD171. التصحيحات والتحسينات مرحّب بها - راجع [CONTRIBUTING.md](ar-CONTRIBUTING).*
+*تم إنشاء هذه الوثائق باستخدام Claude (Anthropic) وتتم صيانتها بواسطة VD171. التصحيحات والتحسينات مرحّب بها: راجع [CONTRIBUTING.md](ar-CONTRIBUTING).*

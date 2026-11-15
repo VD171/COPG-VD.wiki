@@ -18,4 +18,4 @@
 นี่คือการปรับใช้ที่กระชับและเหมาะสมกับโครงการตามจิตวิญญาณของ Contributor
 Covenant
 
-*เอกสารนี้สร้างด้วย Claude (Anthropic) และดูแลรักษาโดย VD171 ยินดีรับการแก้ไขและการปรับปรุง - ดู [CONTRIBUTING.md](th-CONTRIBUTING)*
+*เอกสารนี้สร้างด้วย Claude (Anthropic) และดูแลรักษาโดย VD171 ยินดีรับการแก้ไขและการปรับปรุง: ดู [CONTRIBUTING.md](th-CONTRIBUTING)*

@@ -180,6 +180,13 @@
 - [[tr-SECURITY]]
 - [[tr-USER-GUIDE]]
 
+## uk
+
+- [[uk-ARCHITECTURE]]
+- [[uk-CONFIGURATION]]
+- [[uk-FILE-STRUCTURE]]
+- [[uk-USER-GUIDE]]
+
 ## vi
 
 - [[vi-ARCHITECTURE]]

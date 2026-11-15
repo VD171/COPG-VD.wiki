@@ -77,13 +77,12 @@
 |---|---|---|
 | `resetprop` | bool | デバイス全体の resetprop エンジンを実行するかどうか。 |
 | `autoupdate` | bool | `fingerprint-update.sh` を起動ごとに一度実行するかどうか。デフォルトでオン。 |
-| `spoof_manufacturer` | bool | manufacturer フィールドもスプーフするかどうか。 |
 | `spoof_version` | `never` / `rom` / `force` | Android version グループの適用方法。`never` がデフォルト; `force` はバックアップの復元時に拒否されます。 |
 
 ## `global_fields`
 
 このリスト内の Build フィールドは、スコープ付きモードでもデバイス全体に適用され、値を
-どこでも一貫させます。一貫性に安全なフィールドのみに使用してください - security patch が
+どこでも一貫させます。一貫性に安全なフィールドのみに使用してください: security patch が
 通常のものです。identity や Android version グループをここに **決して** 入れないでください。
 
 ```json
@@ -114,7 +113,7 @@
 }
 ```
 
-*このドキュメントは Claude (Anthropic) で生成され、VD171 によって保守されています。修正と改善を歓迎します - [../CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。*
+*このドキュメントは Claude (Anthropic) で生成され、VD171 によって保守されています。修正と改善を歓迎します: [../CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。*
 
 <!-- doc-footer -->
 

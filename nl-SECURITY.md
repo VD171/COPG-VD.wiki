@@ -16,7 +16,7 @@ serieus.
 - **XDA-Developers:** [@VD171](https://xdaforums.com/m/vd171.4699873/)
 - **XDA-thread:** https://xdaforums.com/t/COPG-VD.4807698/
 - **Telegram:** [@VD_Priv8](https://t.me/VD_Priv8)
-- **Telegram:** [@Priv8_VD](https://t.me/Priv8_VD)
+- **Channel:** [@Priv8_VD](https://t.me/Priv8_VD)
 - **Discord:** [@VD.Priv8](https://discord.com/users/1296831918989639721)
 - **E-mail:** vd.priv8@pm.me
 
@@ -37,4 +37,4 @@ als we kunnen en vermelden je als je dat wilt.
 - Elk voorgebouwd binary en elke library is traceerbaar naar een vastgepinde publieke upstream en wordt
   in CI gebouwd vanuit bron die je kunt inspecteren.
 
-*Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom - zie [CONTRIBUTING.md](nl-CONTRIBUTING).*
+*Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom: zie [CONTRIBUTING.md](nl-CONTRIBUTING).*

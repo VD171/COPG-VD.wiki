@@ -24,7 +24,7 @@ Assistentes e agentes de IA são contribuidores de primeira classe aqui, não um
 - O projeto foi feito para ser legível: a configuração é um único arquivo JSON
   (`/data/adb/COPG-VD/COPG-VD.json`, documentado em [CONFIGURATION.md](pt-CONFIGURATION)),
   os motores são pequenos e autocontidos, e o layout está em [FILE-STRUCTURE.md](pt-FILE-STRUCTURE).
-- Patches assistidos por IA são revisados e aceitos nos mesmos termos de qualquer outro - por
+- Patches assistidos por IA são revisados e aceitos nos mesmos termos de qualquer outro: por
   correção, clareza e as convenções abaixo, não por quem (ou o quê) os escreveu.
 - A mesma régua para todos: uma funcionalidade real nunca é enfraquecida, o spoof permanece coerente, e
   nada secreto ou específico de dispositivo entra no repositório (veja o [.gitignore](../../.gitignore)).
@@ -32,7 +32,7 @@ Assistentes e agentes de IA são contribuidores de primeira classe aqui, não um
 ## Setup de desenvolvimento
 
 - Você precisa de um dispositivo com root ou emulador com Zygisk (KernelSU, APatch ou Magisk) para testar.
-- Compile a biblioteca nativa por ABI com o NDK (r29) e o CMake - veja o passo `Build zygisk
+- Compile a biblioteca nativa por ABI com o NDK (r29) e o CMake: veja o passo `Build zygisk
   libraries` em [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml) para o
   comando exato. O CI compila todas as três ABIs para você.
 - Compile um zip flashável: copie o `libspoof.so` compilado para `module/zygisk/<abi>.so`, depois
@@ -58,17 +58,17 @@ Assistentes e agentes de IA são contribuidores de primeira classe aqui, não um
 - Para adicionar ou alterar uma string: edite `en.js` **e** `en.json`, depois atualize cada
   `<code>.json`. Mexer em um rótulo visível significa atualizar **todos** os arquivos de idioma e
   **todos** os `README.<code>.md`.
-- As traduções são JSON puro - uma ótima primeira contribuição.
+- As traduções são JSON puro: uma ótima primeira contribuição.
 
 ## Commits e PRs
 
 - Mantenha os PRs focados. Descreva o quê e o porquê.
 - Assine seus commits (DCO): `git commit -s` (adiciona `Signed-off-by:`).
-- O CI precisa continuar verde. Seja gentil nas revisões - veja [CODE_OF_CONDUCT.md](pt-CODE_OF_CONDUCT).
+- O CI precisa continuar verde. Seja gentil nas revisões: veja [CODE_OF_CONDUCT.md](pt-CODE_OF_CONDUCT).
 
 ## Boas primeiras issues
 
 Procure as labels `good first issue` e `help wanted`. Traduções, docs e novos
 perfis Pixel são ótimos pontos de partida.
 
-*Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas - veja [CONTRIBUTING.md](pt-CONTRIBUTING).*
+*Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas: veja [CONTRIBUTING.md](pt-CONTRIBUTING).*

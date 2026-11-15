@@ -78,13 +78,12 @@ Inställningar som följer med profilen, så att en säkerhetskopia bär dina va
 |---|---|---|
 | `resetprop` | bool | Om resetprop-motorn över hela enheten körs. |
 | `autoupdate` | bool | Om `fingerprint-update.sh` körs en gång per boot. Standard på. |
-| `spoof_manufacturer` | bool | Om tillverkarfältet också spoofas. |
 | `spoof_version` | `never` / `rom` / `force` | Hur Android-versionsgruppen tillämpas. `never` är standard; `force` nekas vid återställning av en säkerhetskopia. |
 
 ## `global_fields`
 
 Build-fält i den här listan tillämpas över hela enheten även i ett läge med omfattning, för att hålla ett värde
-konsekvent överallt. Använd det endast för koherens-säkra fält - security patch är det
+konsekvent överallt. Använd det endast för koherens-säkra fält: security patch är det
 vanliga. Lägg **aldrig** in identitet eller Android-versionsgruppen här.
 
 ```json
@@ -115,7 +114,7 @@ vanliga. Lägg **aldrig** in identitet eller Android-versionsgruppen här.
 }
 ```
 
-*Den här dokumentationen genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar är välkomna - se [../CONTRIBUTING.md](sv-CONTRIBUTING).*
+*Den här dokumentationen genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar är välkomna: se [../CONTRIBUTING.md](sv-CONTRIBUTING).*
 
 <!-- doc-footer -->
 

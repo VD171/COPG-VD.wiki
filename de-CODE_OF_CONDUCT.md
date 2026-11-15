@@ -18,4 +18,4 @@ gegen diesen Kodex verstoßen, und dürfen Wiederholungstäter sperren.
 Dies ist eine verdichtete, projektgerechte Anpassung des Geistes des Contributor
 Covenant.
 
-*Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen - siehe [CONTRIBUTING.md](de-CONTRIBUTING).*
+*Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen: siehe [CONTRIBUTING.md](de-CONTRIBUTING).*

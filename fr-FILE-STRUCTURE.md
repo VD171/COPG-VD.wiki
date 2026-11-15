@@ -67,7 +67,7 @@ le profil et les réglages (voir [CONFIGURATION.md](fr-CONFIGURATION)), aux côt
 `update.state` et `update.status`. La config n'est jamais commitée ; `module/COPG-VD.json.example`
 est le modèle.
 
-*Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues - voir [../CONTRIBUTING.md](fr-CONTRIBUTING).*
+*Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues: voir [../CONTRIBUTING.md](fr-CONTRIBUTING).*
 
 <!-- doc-footer -->
 

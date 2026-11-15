@@ -36,7 +36,7 @@ Asisten dan agen AI di sini adalah kontributor kelas satu, bukan sekadar pelengk
 
 - Anda memerlukan perangkat atau emulator yang di-root dengan Zygisk (KernelSU, APatch atau
   Magisk) untuk menguji.
-- Bangun library native per ABI dengan NDK (r29) dan CMake - lihat langkah `Build zygisk
+- Bangun library native per ABI dengan NDK (r29) dan CMake: lihat langkah `Build zygisk
   libraries` di [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml) untuk
   perintah yang tepat. CI membangun ketiga ABI untuk Anda.
 - Bangun zip yang dapat di-flash: salin `libspoof.so` yang sudah dibangun ke
@@ -63,17 +63,17 @@ Asisten dan agen AI di sini adalah kontributor kelas satu, bukan sekadar pelengk
 - Untuk menambah atau mengubah string: edit `en.js` **dan** `en.json`, lalu perbarui setiap
   `<code>.json`. Menyentuh label yang terlihat berarti memperbarui **semua** file bahasa dan
   **semua** `README.<code>.md`.
-- Terjemahan adalah JSON biasa - kontribusi pertama yang bagus.
+- Terjemahan adalah JSON biasa: kontribusi pertama yang bagus.
 
 ## Commit & PR
 
 - Jaga PR tetap fokus. Jelaskan apa dan mengapa.
 - Sign off commit Anda (DCO): `git commit -s` (menambahkan `Signed-off-by:`).
-- CI harus tetap hijau. Bersikaplah baik dalam review - lihat [CODE_OF_CONDUCT.md](in-CODE_OF_CONDUCT).
+- CI harus tetap hijau. Bersikaplah baik dalam review: lihat [CODE_OF_CONDUCT.md](in-CODE_OF_CONDUCT).
 
 ## Good first issues
 
 Cari label `good first issue` dan `help wanted`. Terjemahan, dokumentasi, dan profil Pixel
 baru semuanya merupakan titik awal yang bagus.
 
-*Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan sangat diterima - lihat [CONTRIBUTING.md](in-CONTRIBUTING).*
+*Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan sangat diterima: lihat [CONTRIBUTING.md](in-CONTRIBUTING).*

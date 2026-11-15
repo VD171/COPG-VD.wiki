@@ -79,13 +79,12 @@ Impostazioni che viaggiano con il profilo, così un backup porta con sé le tue 
 |---|---|---|
 | `resetprop` | bool | Se il motore resetprop device-wide viene eseguito. |
 | `autoupdate` | bool | Se `fingerprint-update.sh` viene eseguito una volta per boot. Attivo di default. |
-| `spoof_manufacturer` | bool | Se anche il campo manufacturer viene falsificato. |
 | `spoof_version` | `never` / `rom` / `force` | Come si applica il gruppo versione Android. `never` è il predefinito; `force` viene rifiutato durante il ripristino di un backup. |
 
 ## `global_fields`
 
 I campi Build in questa lista vengono applicati a livello dell'intero dispositivo anche in una modalità scoped, per mantenere un valore
-coerente ovunque. Usala solo per campi sicuri per la coerenza - la security patch è quello
+coerente ovunque. Usala solo per campi sicuri per la coerenza: la security patch è quello
 abituale. **Mai** mettere qui l'identità o il gruppo versione Android.
 
 ```json
@@ -116,7 +115,7 @@ abituale. **Mai** mettere qui l'identità o il gruppo versione Android.
 }
 ```
 
-*Questa documentazione è stata generata con Claude (Anthropic) ed è mantenuta da VD171. Correzioni e miglioramenti sono benvenuti - vedi [../CONTRIBUTING.md](it-CONTRIBUTING).*
+*Questa documentazione è stata generata con Claude (Anthropic) ed è mantenuta da VD171. Correzioni e miglioramenti sono benvenuti: vedi [../CONTRIBUTING.md](it-CONTRIBUTING).*
 
 <!-- doc-footer -->
 

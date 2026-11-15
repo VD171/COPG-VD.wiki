@@ -18,4 +18,4 @@ bryter mot den här koden, och kan banna återfallsförbrytare.
 Detta är en komprimerad, projektanpassad bearbetning av andan i Contributor
 Covenant.
 
-*Den här dokumentationen genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar är välkomna - se [CONTRIBUTING.md](sv-CONTRIBUTING).*
+*Den här dokumentationen genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar är välkomna: se [CONTRIBUTING.md](sv-CONTRIBUTING).*

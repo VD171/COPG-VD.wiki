@@ -66,7 +66,7 @@ COPG-VD/
 และการตั้งค่า (ดู [CONFIGURATION.md](th-CONFIGURATION)) พร้อมกับ `update.log`, `update.state` และ
 `update.status` การกำหนดค่าไม่เคยถูก commit; `module/COPG-VD.json.example` คือแม่แบบ
 
-*เอกสารนี้สร้างด้วย Claude (Anthropic) และดูแลรักษาโดย VD171 ยินดีรับการแก้ไขและการปรับปรุง - ดู [../CONTRIBUTING.md](th-CONTRIBUTING)*
+*เอกสารนี้สร้างด้วย Claude (Anthropic) และดูแลรักษาโดย VD171 ยินดีรับการแก้ไขและการปรับปรุง: ดู [../CONTRIBUTING.md](th-CONTRIBUTING)*
 
 <!-- doc-footer -->
 

@@ -16,7 +16,7 @@ vážně.
 - **XDA-Developers:** [@VD171](https://xdaforums.com/m/vd171.4699873/)
 - **XDA thread:** https://xdaforums.com/t/COPG-VD.4807698/
 - **Telegram:** [@VD_Priv8](https://t.me/VD_Priv8)
-- **Telegram:** [@Priv8_VD](https://t.me/Priv8_VD)
+- **Channel:** [@Priv8_VD](https://t.me/Priv8_VD)
 - **Discord:** [@VD.Priv8](https://discord.com/users/1296831918989639721)
 - **E-mail:** vd.priv8@pm.me
 
@@ -37,4 +37,4 @@ jako autora, pokud si to přejete.
 - Každý předkompilovaný binární soubor a knihovna je dohledatelný k připnutému veřejnému
   upstreamu a je sestaven v CI ze zdrojového kódu, který si můžete prohlédnout.
 
-*Tato dokumentace byla vygenerována pomocí Claude (Anthropic) a je udržována VD171. Opravy a vylepšení jsou vítány - viz [CONTRIBUTING.md](cs-CONTRIBUTING).*
+*Tato dokumentace byla vygenerována pomocí Claude (Anthropic) a je udržována VD171. Opravy a vylepšení jsou vítány: viz [CONTRIBUTING.md](cs-CONTRIBUTING).*

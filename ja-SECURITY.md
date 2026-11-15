@@ -16,7 +16,7 @@ COPG-VD は root として実行され、Zygisk を通じてアプリプロセ�
 - **XDA-Developers:** [@VD171](https://xdaforums.com/m/vd171.4699873/)
 - **XDA スレッド:** https://xdaforums.com/t/COPG-VD.4807698/
 - **Telegram:** [@VD_Priv8](https://t.me/VD_Priv8)
-- **Telegram:** [@Priv8_VD](https://t.me/Priv8_VD)
+- **Channel:** [@Priv8_VD](https://t.me/Priv8_VD)
 - **Discord:** [@VD.Priv8](https://discord.com/users/1296831918989639721)
 - **E-mail:** vd.priv8@pm.me
 
@@ -37,4 +37,4 @@ COPG-VD は root として実行され、Zygisk を通じてアプリプロセ�
 - すべてのビルド済みバイナリとライブラリは、固定された公開 upstream まで追跡可能で、あなたが
   検査できるソースから CI でビルドされます。
 
-*このドキュメントは Claude (Anthropic) で生成され、VD171 によって保守されています。修正と改善を歓迎します - [CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。*
+*このドキュメントは Claude (Anthropic) で生成され、VD171 によって保守されています。修正と改善を歓迎します: [CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。*

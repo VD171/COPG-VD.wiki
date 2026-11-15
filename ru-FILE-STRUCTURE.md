@@ -62,11 +62,11 @@ COPG-VD/
 
 ## Конфигурация времени выполнения (не в репозитории)
 
-`/data/adb/COPG-VD/` на устройстве - это собственный каталог модуля: `COPG-VD.json` хранит профиль
+`/data/adb/COPG-VD/` на устройстве является собственным каталогом модуля: `COPG-VD.json` хранит профиль
 и настройки (смотрите [CONFIGURATION.md](ru-CONFIGURATION)), рядом с `update.log`, `update.state` и
-`update.status`. Конфигурация никогда не коммитится; `module/COPG-VD.json.example` - это шаблон.
+`update.status`. Конфигурация никогда не коммитится; `module/COPG-VD.json.example`: шаблон.
 
-*Эта документация была сгенерирована с Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются - смотрите [../CONTRIBUTING.md](ru-CONTRIBUTING).*
+*Эта документация была сгенерирована с Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются: смотрите [../CONTRIBUTING.md](ru-CONTRIBUTING).*
 
 <!-- doc-footer -->
 

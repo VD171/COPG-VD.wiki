@@ -19,4 +19,4 @@ reincidentes.
 Esta es una adaptación condensada y apropiada para el proyecto del espíritu del Contributor
 Covenant.
 
-*Esta documentación fue generada con Claude (Anthropic) y es mantenida por VD171. Las correcciones y mejoras son bienvenidas - consulta [CONTRIBUTING.md](es-CONTRIBUTING).*
+*Esta documentación fue generada con Claude (Anthropic) y es mantenida por VD171. Las correcciones y mejoras son bienvenidas: consulta [CONTRIBUTING.md](es-CONTRIBUTING).*

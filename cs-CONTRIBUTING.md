@@ -33,7 +33,7 @@ AI asistenti a agenti jsou zde prvotřídní přispěvatelé, ne dodatečný ná
 
 - Pro testování potřebujete rootnuté zařízení nebo emulátor se Zygiskem (KernelSU, APatch
   nebo Magisk).
-- Sestavte nativní knihovnu per ABI pomocí NDK (r29) a CMake - přesný příkaz viz krok
+- Sestavte nativní knihovnu per ABI pomocí NDK (r29) a CMake: přesný příkaz viz krok
   `Build zygisk libraries` v [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml).
   CI sestaví všechny tři ABI za vás.
 - Sestavte flashovatelný zip: zkopírujte sestavené `libspoof.so` do `module/zygisk/<abi>.so`,
@@ -59,17 +59,17 @@ AI asistenti a agenti jsou zde prvotřídní přispěvatelé, ne dodatečný ná
 - Pro přidání nebo změnu řetězce: upravte `en.js` **a** `en.json`, pak aktualizujte každý
   `<code>.json`. Dotknout se viditelného popisku znamená aktualizovat **všechny** jazykové
   soubory a **všechny** `README.<code>.md`.
-- Překlady jsou prostý JSON - skvělý první příspěvek.
+- Překlady jsou prostý JSON: skvělý první příspěvek.
 
 ## Commity a PR
 
 - Udržujte PR zaměřené. Popište co a proč.
 - Podepište své commity (DCO): `git commit -s` (přidá `Signed-off-by:`).
-- CI musí zůstat zelené. Buďte laskaví v recenzích - viz [CODE_OF_CONDUCT.md](cs-CODE_OF_CONDUCT).
+- CI musí zůstat zelené. Buďte laskaví v recenzích: viz [CODE_OF_CONDUCT.md](cs-CODE_OF_CONDUCT).
 
 ## Dobré první úkoly
 
 Hledejte štítky `good first issue` a `help wanted`. Překlady, dokumentace a nové profily
 Pixelů jsou skvělé výchozí body.
 
-*Tato dokumentace byla vygenerována pomocí Claude (Anthropic) a je udržována VD171. Opravy a vylepšení jsou vítány - viz [CONTRIBUTING.md](cs-CONTRIBUTING).*
+*Tato dokumentace byla vygenerována pomocí Claude (Anthropic) a je udržována VD171. Opravy a vylepšení jsou vítány: viz [CONTRIBUTING.md](cs-CONTRIBUTING).*

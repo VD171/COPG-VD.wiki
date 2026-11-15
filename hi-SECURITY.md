@@ -16,7 +16,7 @@ COPG-VD root के रूप में चलता है और Zygisk के
 - **XDA-Developers:** [@VD171](https://xdaforums.com/m/vd171.4699873/)
 - **XDA थ्रेड:** https://xdaforums.com/t/COPG-VD.4807698/
 - **Telegram:** [@VD_Priv8](https://t.me/VD_Priv8)
-- **Telegram:** [@Priv8_VD](https://t.me/Priv8_VD)
+- **Channel:** [@Priv8_VD](https://t.me/Priv8_VD)
 - **Discord:** [@VD.Priv8](https://discord.com/users/1296831918989639721)
 - **ई-मेल:** vd.priv8@pm.me
 
@@ -37,4 +37,4 @@ COPG-VD root के रूप में चलता है और Zygisk के
 - हर पूर्व-निर्मित बाइनरी और लाइब्रेरी एक पिन किए गए सार्वजनिक upstream तक ट्रेस करने योग्य है और CI
   में उस सोर्स से बनाई जाती है जिसकी आप जाँच कर सकते हैं।
 
-*यह दस्तावेज़ीकरण Claude (Anthropic) के साथ तैयार किया गया था और इसका रखरखाव VD171 द्वारा किया जाता है। सुधार और बेहतरी का स्वागत है - [CONTRIBUTING.md](hi-CONTRIBUTING) देखें।*
+*यह दस्तावेज़ीकरण Claude (Anthropic) के साथ तैयार किया गया था और इसका रखरखाव VD171 द्वारा किया जाता है। सुधार और बेहतरी का स्वागत है: [CONTRIBUTING.md](hi-CONTRIBUTING) देखें।*

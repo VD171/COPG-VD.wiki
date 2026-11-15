@@ -25,7 +25,7 @@ a pas d'application et, hormis la récupération optionnelle du profil, pas de r
 Comme les forks héritent de la copie copy-on-write de la mémoire du zygote, chaque
 application part de la config lue au démarrage. Le module relit le fichier par processus
 ciblé seulement quand il a réellement changé, de sorte qu'une application nouvellement
-démarrée ou rouverte prend un profil édité - mais la décision de scope elle-même est prise
+démarrée ou rouverte prend un profil édité: mais la décision de scope elle-même est prise
 au démarrage du zygote, donc **changer le scope, les moteurs ou `drm_targets` nécessite un
 redémarrage**.
 
@@ -78,7 +78,7 @@ désactivé par défaut et verrouillé derrière `spoof_version`. Le module lit 
 depuis `/system/build.prop`, jamais depuis `getprop`, parce que `getprop` est exactement ce
 qu'il falsifie. Voir le piège dans [USER-GUIDE.md](fr-USER-GUIDE#the-android-version-trap).
 
-*Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues - voir [../CONTRIBUTING.md](fr-CONTRIBUTING).*
+*Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues: voir [../CONTRIBUTING.md](fr-CONTRIBUTING).*
 
 <!-- doc-footer -->
 

@@ -17,4 +17,4 @@ a mohou zabanovat opakované porušovatele.
 
 Toto je zhuštěná, projektu přiměřená adaptace ducha Contributor Covenant.
 
-*Tato dokumentace byla vygenerována pomocí Claude (Anthropic) a je udržována VD171. Opravy a vylepšení jsou vítány - viz [CONTRIBUTING.md](cs-CONTRIBUTING).*
+*Tato dokumentace byla vygenerována pomocí Claude (Anthropic) a je udržována VD171. Opravy a vylepšení jsou vítány: viz [CONTRIBUTING.md](cs-CONTRIBUTING).*

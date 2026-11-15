@@ -56,7 +56,7 @@ nhất quán.
 > **Nhóm version là đặc biệt.** `ANDROID_VERSION`, `SDK_INT`, `SDK_FULL` và `CODENAME` mô tả
 > ROM của bạn, không phải thiết bị được giả mạo. Nâng chúng lên sẽ làm điện thoại softloop.
 > Chúng không có trong hồ sơ đi kèm và chỉ áp dụng khi `COPG-VD-Settings.spoof_version` cho
-> phép - xem [USER-GUIDE.md](vi-USER-GUIDE#the-android-version-trap).
+> phép: xem [USER-GUIDE.md](vi-USER-GUIDE#the-android-version-trap).
 
 ### Trạng thái của trường
 
@@ -79,14 +79,13 @@ Các thiết lập đi cùng với hồ sơ, nên một bản sao lưu mang theo
 |---|---|---|
 | `resetprop` | bool | Liệu động cơ resetprop toàn thiết bị có chạy không. |
 | `autoupdate` | bool | Liệu `fingerprint-update.sh` có chạy một lần mỗi lần khởi động không. Mặc định bật. |
-| `spoof_manufacturer` | bool | Liệu trường manufacturer có được giả mạo hay không. |
 | `spoof_version` | `never` / `rom` / `force` | Cách nhóm phiên bản Android được áp dụng. `never` là mặc định; `force` bị từ chối khi khôi phục một bản sao lưu. |
 
 ## `global_fields`
 
 Các trường Build trong danh sách này được áp dụng trên toàn thiết bị ngay cả trong chế độ
 có phạm vi, để giữ một giá trị nhất quán ở mọi nơi. Chỉ dùng nó cho các trường an toàn về
-tính nhất quán - security patch là trường thường dùng. **Không bao giờ** đặt identity hoặc
+tính nhất quán: security patch là trường thường dùng. **Không bao giờ** đặt identity hoặc
 nhóm phiên bản Android ở đây.
 
 ```json
@@ -117,7 +116,7 @@ nhóm phiên bản Android ở đây.
 }
 ```
 
-*Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Các chỉnh sửa và cải tiến đều được hoan nghênh - xem [../CONTRIBUTING.md](vi-CONTRIBUTING).*
+*Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Các chỉnh sửa và cải tiến đều được hoan nghênh: xem [../CONTRIBUTING.md](vi-CONTRIBUTING).*
 
 <!-- doc-footer -->
 

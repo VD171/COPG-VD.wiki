@@ -78,13 +78,12 @@ Ustawienia, które podróżują z profilem, więc kopia zapasowa niesie Twoje wy
 |---|---|---|
 | `resetprop` | bool | Czy działa silnik resetprop obejmujący całe urządzenie. |
 | `autoupdate` | bool | Czy `fingerprint-update.sh` uruchamia się raz na rozruch. Domyślnie włączone. |
-| `spoof_manufacturer` | bool | Czy pole producenta jest również fałszowane. |
 | `spoof_version` | `never` / `rom` / `force` | Jak stosuje się grupa wersji Androida. `never` jest domyślne; `force` jest odrzucane podczas przywracania kopii zapasowej. |
 
 ## `global_fields`
 
 Pola Build z tej listy są stosowane na poziomie całego urządzenia nawet w trybie z zakresem, aby utrzymać wartość
-spójną wszędzie. Używaj tego tylko dla pól bezpiecznych pod względem spójności - zwykle jest to security patch.
+spójną wszędzie. Używaj tego tylko dla pól bezpiecznych pod względem spójności: zwykle jest to security patch.
 **Nigdy** nie umieszczaj tu tożsamości ani grupy wersji Androida.
 
 ```json
@@ -115,7 +114,7 @@ spójną wszędzie. Używaj tego tylko dla pól bezpiecznych pod względem spój
 }
 ```
 
-*Ta dokumentacja została wygenerowana z Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane - zobacz [../CONTRIBUTING.md](pl-CONTRIBUTING).*
+*Ta dokumentacja została wygenerowana z Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane: zobacz [../CONTRIBUTING.md](pl-CONTRIBUTING).*
 
 <!-- doc-footer -->
 

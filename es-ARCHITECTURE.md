@@ -25,7 +25,7 @@ aparte de la obtención opcional del perfil, no hay red.
 Como los forks heredan la copia copy-on-write de la memoria del zygote, cada app arranca a
 partir de la configuración leída en el arranque. El módulo relee el archivo por proceso
 objetivo solo cuando realmente ha cambiado, de modo que una app recién iniciada o reabierta
-toma un perfil editado - pero la decisión de alcance en sí se toma en el arranque de zygote,
+toma un perfil editado: pero la decisión de alcance en sí se toma en el arranque de zygote,
 así que **cambiar el alcance, los motores o `drm_targets` requiere un reinicio**.
 
 ## Los motores
@@ -77,7 +77,7 @@ predeterminada y protegido tras `spoof_version`. El módulo lee la versión real
 `/system/build.prop`, nunca de `getprop`, porque `getprop` es justo lo que falsifica.
 Consulta la trampa en [USER-GUIDE.md](es-USER-GUIDE#the-android-version-trap).
 
-*Esta documentación fue generada con Claude (Anthropic) y es mantenida por VD171. Las correcciones y mejoras son bienvenidas - consulta [../CONTRIBUTING.md](es-CONTRIBUTING).*
+*Esta documentación fue generada con Claude (Anthropic) y es mantenida por VD171. Las correcciones y mejoras son bienvenidas: consulta [../CONTRIBUTING.md](es-CONTRIBUTING).*
 
 <!-- doc-footer -->
 

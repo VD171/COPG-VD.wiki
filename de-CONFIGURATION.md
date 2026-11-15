@@ -56,7 +56,7 @@ Attestierungspfad einen anderen Wert als den einfachen melden, sodass der Keysto
 > **Die Versionsgruppe ist speziell.** `ANDROID_VERSION`, `SDK_INT`, `SDK_FULL` und `CODENAME`
 > beschreiben deine ROM, nicht das vorgetäuschte Gerät. Sie anzuheben, bringt das Telefon in
 > einen Softloop. Sie sind nicht im mitgelieferten Profil und greifen nur, wenn
-> `COPG-VD-Settings.spoof_version` es erlaubt - siehe [USER-GUIDE.md](de-USER-GUIDE#the-android-version-trap).
+> `COPG-VD-Settings.spoof_version` es erlaubt: siehe [USER-GUIDE.md](de-USER-GUIDE#the-android-version-trap).
 
 ### Feldzustände
 
@@ -79,13 +79,12 @@ Einstellungen, die mit dem Profil reisen, sodass ein Backup deine Entscheidungen
 |---|---|---|
 | `resetprop` | bool | Ob die geräteweite resetprop-Engine läuft. |
 | `autoupdate` | bool | Ob `fingerprint-update.sh` einmal pro Boot läuft. Standardmäßig an. |
-| `spoof_manufacturer` | bool | Ob auch das Herstellerfeld gefälscht wird. |
 | `spoof_version` | `never` / `rom` / `force` | Wie die Android-Versionsgruppe greift. `never` ist der Standard; `force` wird beim Wiederherstellen eines Backups abgelehnt. |
 
 ## `global_fields`
 
 Build-Felder in dieser Liste werden auch in einem Scope-Modus geräteweit angewandt, um einen
-Wert überall konsistent zu halten. Nutze sie nur für kohärenzsichere Felder - der Security Patch
+Wert überall konsistent zu halten. Nutze sie nur für kohärenzsichere Felder: der Security Patch
 ist der übliche. Lege **niemals** Identität oder die Android-Versionsgruppe hier ab.
 
 ```json
@@ -116,7 +115,7 @@ ist der übliche. Lege **niemals** Identität oder die Android-Versionsgruppe hi
 }
 ```
 
-*Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen - siehe [../CONTRIBUTING.md](de-CONTRIBUTING).*
+*Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen: siehe [../CONTRIBUTING.md](de-CONTRIBUTING).*
 
 <!-- doc-footer -->
 
