@@ -73,8 +73,6 @@ softloop. لذلك تكون مجموعة الإصدار معطّلة افترا�
 `getprop` أبداً، لأن `getprop` هو تحديداً ما تزوّره. راجع الفخّ في
 [USER-GUIDE.md](ar-USER-GUIDE#the-android-version-trap).
 
-*تم إنشاء هذه الوثائق باستخدام Claude (Anthropic) وتتم صيانتها بواسطة VD171. التصحيحات والتحسينات مرحّب بها: راجع [../CONTRIBUTING.md](ar-CONTRIBUTING).*
-
 <!-- doc-footer -->
 
 ---

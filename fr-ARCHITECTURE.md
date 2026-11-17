@@ -78,8 +78,6 @@ désactivé par défaut et verrouillé derrière `spoof_version`. Le module lit 
 depuis `/system/build.prop`, jamais depuis `getprop`, parce que `getprop` est exactement ce
 qu'il falsifie. Voir le piège dans [USER-GUIDE.md](fr-USER-GUIDE#the-android-version-trap).
 
-*Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues: voir [../CONTRIBUTING.md](fr-CONTRIBUTING).*
-
 <!-- doc-footer -->
 
 ---

@@ -73,8 +73,6 @@ softloop. Grupa wersji jest zatem domyślnie wyłączona i strzeżona przez
 `getprop`, ponieważ `getprop` jest dokładnie tym, co fałszuje. Zobacz pułapkę w
 [USER-GUIDE.md](pl-USER-GUIDE#the-android-version-trap).
 
-*Ta dokumentacja została wygenerowana z Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane: zobacz [../CONTRIBUTING.md](pl-CONTRIBUTING).*
-
 <!-- doc-footer -->
 
 ---

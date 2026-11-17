@@ -183,8 +183,11 @@
 ## uk
 
 - [[uk-ARCHITECTURE]]
+- [[uk-CODE_OF_CONDUCT]]
 - [[uk-CONFIGURATION]]
+- [[uk-CONTRIBUTING]]
 - [[uk-FILE-STRUCTURE]]
+- [[uk-SECURITY]]
 - [[uk-USER-GUIDE]]
 
 ## vi
