@@ -1,4 +1,4 @@
-**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | فارسی | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](in-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
+**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | فارسی | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](id-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Українська](uk-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
 
 ---
 
@@ -18,7 +18,7 @@ COPG-VD شناسه دستگاه (fingerprint) و build را بازنویسی م�
    GooglePhotosUnlimited ندارید.
 
 WebUI را از مدیر روت خود باز کنید تا ماژول را هدایت کنید. کاربران Magisk آن را با
-[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) یا [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) باز می‌کنند. همه چیز
+[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) یا [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) یا [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases) باز می‌کنند. همه چیز
 همچنین مستقیماً در `/data/adb/COPG-VD/COPG-VD.json` قابل ویرایش است.
 
 ## چه کسی spoof را می‌بیند (scope)
@@ -143,7 +143,7 @@ Android version** (`COPG-VD-Settings.spoof_version`) تعیین می‌کند ک
   Google Play services را kill کنید تا دوباره attest کند.
 - **تلفن پس از فعال کردن version spoofing دچار softloop می‌شود.** این همان تله نسخه اندروید
   بالاست: `spoof_version` را به `never` برگردانید.
-- **WebUI روی Magisk باز نمی‌شود.** از [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) یا [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) استفاده کنید.
+- **WebUI روی Magisk باز نمی‌شود.** از [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) یا [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) یا [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases) استفاده کنید.
 
 <!-- doc-footer -->
 

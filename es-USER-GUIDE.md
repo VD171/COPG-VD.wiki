@@ -1,4 +1,4 @@
-**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | Español | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](in-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
+**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | Español | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](id-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Українська](uk-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
 
 ---
 
@@ -19,7 +19,7 @@ consulta [CONFIGURATION.md](es-CONFIGURATION); para saber cómo funciona por den
    GooglePhotosUnlimited.
 
 Abre la WebUI desde tu gestor de root para controlar el módulo. Los usuarios de Magisk la
-abren con [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) o [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases). Todo
+abren con [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) o [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) o [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases). Todo
 también puede editarse directamente en `/data/adb/COPG-VD/COPG-VD.json`.
 
 ## Quién ve el spoof (alcance)
@@ -150,7 +150,7 @@ No hace ninguna petición de red; todo lo que necesita viene dentro del módulo.
   el dispositivo. Mata Google Play services para que vuelva a atestiguar.
 - **El teléfono entra en softloop tras activar el spoof de versión.** Esa es la trampa de la
   versión de Android de arriba: vuelve a poner `spoof_version` en `never`.
-- **La WebUI no se abre en Magisk.** Usa [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) o [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases).
+- **La WebUI no se abre en Magisk.** Usa [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) o [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) o [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases).
 
 <!-- doc-footer -->
 

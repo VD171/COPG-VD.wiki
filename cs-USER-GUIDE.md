@@ -1,4 +1,4 @@
-**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | Čeština | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](in-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
+**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | Čeština | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](id-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Українська](uk-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
 
 ---
 
@@ -18,7 +18,7 @@ jak to funguje uvnitř, viz [ARCHITECTURE.md](cs-ARCHITECTURE).
    GooglePhotosUnlimited.
 
 Otevřete WebUI ze svého root manageru pro ovládání modulu. Uživatelé Magisku ji otevřou
-pomocí [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) nebo [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases). Vše
+pomocí [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) nebo [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) nebo [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases). Vše
 lze také upravovat přímo v `/data/adb/COPG-VD/COPG-VD.json`.
 
 ## Kdo vidí spoof (rozsah)
@@ -141,7 +141,7 @@ Nedělá žádný síťový požadavek; vše, co potřebuje, přichází uvnitř
   Google Play services, aby znovu provedly atestaci.
 - **Telefon se po zapnutí spoofu verze dostane do softloopu.** To je past na verzi
   Androidu výše: nastavte `spoof_version` zpět na `never`.
-- **WebUI se na Magisku neotevře.** Použijte [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) nebo [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases).
+- **WebUI se na Magisku neotevře.** Použijte [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) nebo [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) nebo [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases).
 
 <!-- doc-footer -->
 

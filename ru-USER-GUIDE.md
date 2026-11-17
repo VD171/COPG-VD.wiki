@@ -1,4 +1,4 @@
-**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](in-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | Русский | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
+**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](id-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | Русский | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Українська](uk-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
 
 ---
 
@@ -18,7 +18,7 @@ COPG-VD переписывает отпечаток (fingerprint) и build ус�
    GooglePhotosUnlimited.
 
 Откройте WebUI из вашего root-менеджера, чтобы управлять модулем. Пользователи Magisk открывают его через
-[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) или [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases). Всё
+[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) или [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) или [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases). Всё
 можно также редактировать напрямую в `/data/adb/COPG-VD/COPG-VD.json`.
 
 ## Кто видит подмену (область действия)
@@ -142,7 +142,7 @@ Android version** (`COPG-VD-Settings.spoof_version`) решает, примен�
   сервисы Google Play, чтобы они повторно прошли аттестацию.
 - **Телефон уходит в softloop после включения подмены версии.** Это ловушка версии Android,
   описанная выше: верните `spoof_version` обратно в `never`.
-- **WebUI не открывается на Magisk.** Используйте [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) или [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases).
+- **WebUI не открывается на Magisk.** Используйте [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) или [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) или [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases).
 
 <!-- doc-footer -->
 

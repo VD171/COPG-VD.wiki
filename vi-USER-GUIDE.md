@@ -1,4 +1,4 @@
-**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](in-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | Tiếng Việt | [中文](zh-USER-GUIDE)
+**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](id-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Українська](uk-USER-GUIDE) | Tiếng Việt | [中文](zh-USER-GUIDE)
 
 ---
 
@@ -20,7 +20,7 @@ trị, xem [CONFIGURATION.md](vi-CONFIGURATION); để biết cách nó hoạt �
    GooglePhotosUnlimited.
 
 Mở WebUI từ trình quản lý root của bạn để điều khiển mô-đun. Người dùng Magisk mở nó bằng
-[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) hoặc [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases). Mọi thứ cũng
+[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) hoặc [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) hoặc [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases). Mọi thứ cũng
 có thể được chỉnh sửa trực tiếp trong `/data/adb/COPG-VD/COPG-VD.json`.
 
 ## Ai thấy sự giả mạo (phạm vi)
@@ -147,7 +147,7 @@ Nó không thực hiện yêu cầu mạng nào; mọi thứ nó cần đều đ
   Kết thúc Google Play services để nó chứng thực lại.
 - **Điện thoại softloop sau khi bật giả mạo phiên bản.** Đó là cái bẫy phiên bản Android ở
   trên: đặt `spoof_version` trở lại `never`.
-- **WebUI không mở trên Magisk.** Dùng [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) hoặc [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases).
+- **WebUI không mở trên Magisk.** Dùng [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) hoặc [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) hoặc [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases).
 
 <!-- doc-footer -->
 

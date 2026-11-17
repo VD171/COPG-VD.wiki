@@ -70,15 +70,15 @@
 - [[hi-SECURITY]]
 - [[hi-USER-GUIDE]]
 
-## in
+## id
 
-- [[in-ARCHITECTURE]]
-- [[in-CODE_OF_CONDUCT]]
-- [[in-CONFIGURATION]]
-- [[in-CONTRIBUTING]]
-- [[in-FILE-STRUCTURE]]
-- [[in-SECURITY]]
-- [[in-USER-GUIDE]]
+- [[id-ARCHITECTURE]]
+- [[id-CODE_OF_CONDUCT]]
+- [[id-CONFIGURATION]]
+- [[id-CONTRIBUTING]]
+- [[id-FILE-STRUCTURE]]
+- [[id-SECURITY]]
+- [[id-USER-GUIDE]]
 
 ## it
 

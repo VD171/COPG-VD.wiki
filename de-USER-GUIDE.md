@@ -1,4 +1,4 @@
-**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | Deutsch | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](in-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
+**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | Deutsch | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](id-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Українська](uk-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
 
 ---
 
@@ -18,7 +18,7 @@ Wert siehe [CONFIGURATION.md](de-CONFIGURATION); wie es intern funktioniert, sie
    PlayIntegrityFix noch GooglePhotosUnlimited.
 
 Öffne die WebUI aus deinem Root-Manager, um das Modul zu steuern. Magisk-Nutzer öffnen sie mit
-[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) oder [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases). Alles lässt sich
+[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) oder [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) oder [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases). Alles lässt sich
 auch direkt in `/data/adb/COPG-VD/COPG-VD.json` bearbeiten.
 
 ## Wer die Täuschung sieht (Scope)
@@ -142,7 +142,7 @@ Es stellt keine Netzwerkanfrage; alles, was es braucht, wird im Modul mitgeliefe
   kohärent bleibt. Beende die Google Play services, damit er sich neu attestiert.
 - **Das Telefon geht nach dem Aktivieren des Versions-Spoofings in einen Softloop.** Das ist die
   Android-Versions-Falle oben: setze `spoof_version` zurück auf `never`.
-- **Die WebUI öffnet sich auf Magisk nicht.** Nutze [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) oder [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases).
+- **Die WebUI öffnet sich auf Magisk nicht.** Nutze [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) oder [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) oder [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases).
 
 <!-- doc-footer -->
 

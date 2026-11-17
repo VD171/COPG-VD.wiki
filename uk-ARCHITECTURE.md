@@ -1,4 +1,4 @@
-> **Languages:** [English](ARCHITECTURE) · [العربية](ARCHITECTURE) · [Čeština](ARCHITECTURE) · [Deutsch](ARCHITECTURE) · [Español](ARCHITECTURE) · [فارسی](ARCHITECTURE) · [Français](ARCHITECTURE) · [हिन्दी](ARCHITECTURE) · [Bahasa Indonesia](ARCHITECTURE) · [Italiano](ARCHITECTURE) · [日本語](ARCHITECTURE) · [한국어](ARCHITECTURE) · [Nederlands](ARCHITECTURE) · [Polski](ARCHITECTURE) · [Português](ARCHITECTURE) · [Русский](ARCHITECTURE) · [Svenska](ARCHITECTURE) · [ไทย](ARCHITECTURE) · [Türkçe](ARCHITECTURE) · Українська · [Tiếng Việt](ARCHITECTURE) · [中文](ARCHITECTURE)
+**Languages:** [English](ARCHITECTURE) | [العربية](ar-ARCHITECTURE) | [Čeština](cs-ARCHITECTURE) | [Deutsch](de-ARCHITECTURE) | [Español](es-ARCHITECTURE) | [فارسی](fa-ARCHITECTURE) | [Français](fr-ARCHITECTURE) | [हिन्दी](hi-ARCHITECTURE) | [Bahasa Indonesia](id-ARCHITECTURE) | [Italiano](it-ARCHITECTURE) | [日本語](ja-ARCHITECTURE) | [한국어](ko-ARCHITECTURE) | [Nederlands](nl-ARCHITECTURE) | [Polski](pl-ARCHITECTURE) | [Português](pt-ARCHITECTURE) | [Русский](ru-ARCHITECTURE) | [Svenska](sv-ARCHITECTURE) | [ไทย](th-ARCHITECTURE) | [Türkçe](tr-ARCHITECTURE) | Українська | [Tiếng Việt](vi-ARCHITECTURE) | [中文](zh-ARCHITECTURE)
 
 ---
 
@@ -61,8 +61,8 @@ COPG-VD є модулем Zygisk: невелика нативна бібліот
 з WebUI чи раз на завантаження. Він використовує власний вбудований завантажувач модуля (не `PATH`
 `curl`/`wget`), перевіряє кожне значення перед використанням, ніколи не йде назад і відхиляє
 профіль, що підмінює інший пристрій. `android.os.Build` записується під час старту zygote, тож
-нові значення доходять до застосунків при наступному перезавантаженні. Див. [USER-GUIDE.md](USER-GUIDE) для користувацького
-боку і [CONFIGURATION.md](CONFIGURATION) для полів.
+нові значення доходять до застосунків при наступному перезавантаженні. Див. [USER-GUIDE.md](uk-USER-GUIDE) для користувацького
+боку і [CONFIGURATION.md](uk-CONFIGURATION) для полів.
 
 ## Чому версія Android не підмінюється за замовчуванням
 
@@ -71,10 +71,10 @@ COPG-VD є модулем Zygisk: невелика нативна бібліот
 softloop. Тому група версії вимкнена за замовчуванням і захищена за
 `spoof_version`. Модуль читає справжню версію з `/system/build.prop`, ніколи з
 `getprop`, бо `getprop` і є саме те, що він фальсифікує. Див. пастку у
-[USER-GUIDE.md](USER-GUIDE#the-android-version-trap).
+[USER-GUIDE.md](uk-USER-GUIDE#the-android-version-trap).
 
 <!-- doc-footer -->
 
 ---
 
-> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](CONTRIBUTING)._
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._

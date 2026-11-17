@@ -1,4 +1,4 @@
-> **Languages:** [English](USER-GUIDE) · [العربية](USER-GUIDE) · [Čeština](USER-GUIDE) · [Deutsch](USER-GUIDE) · [Español](USER-GUIDE) · [فارسی](USER-GUIDE) · [Français](USER-GUIDE) · [हिन्दी](USER-GUIDE) · [Bahasa Indonesia](USER-GUIDE) · [Italiano](USER-GUIDE) · [日本語](USER-GUIDE) · [한국어](USER-GUIDE) · [Nederlands](USER-GUIDE) · [Polski](USER-GUIDE) · [Português](USER-GUIDE) · [Русский](USER-GUIDE) · [Svenska](USER-GUIDE) · [ไทย](USER-GUIDE) · [Türkçe](USER-GUIDE) · Українська · [Tiếng Việt](USER-GUIDE) · [中文](USER-GUIDE)
+**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](id-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | Українська | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
 
 ---
 
@@ -7,7 +7,7 @@
 COPG-VD переписує fingerprint і build пристрою, щоб вибрані вами застосунки бачили Pixel
 замість вашого справжнього пристрою. Цей посібник проведе вас від встановлення до робочого
 налаштування й через вибори, які трапляються по дорозі. Про кожне поле та значення див.
-[CONFIGURATION.md](CONFIGURATION); про те, як це працює всередині, див. [ARCHITECTURE.md](ARCHITECTURE).
+[CONFIGURATION.md](uk-CONFIGURATION); про те, як це працює всередині, див. [ARCHITECTURE.md](uk-ARCHITECTURE).
 
 ## Встановлення
 
@@ -18,7 +18,7 @@ COPG-VD переписує fingerprint і build пристрою, щоб виб�
    GooglePhotosUnlimited.
 
 Відкрийте WebUI зі свого root-менеджера, щоб керувати модулем. Користувачі Magisk відкривають його за допомогою
-[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) або [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases). Усе
+[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) або [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) або [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases). Усе
 також можна редагувати безпосередньо у `/data/adb/COPG-VD/COPG-VD.json`.
 
 ## Хто бачить підміну (область)
@@ -142,10 +142,10 @@ Fingerprint старіє: Google ротує заводські образи, і 
   сервіси Google Play, щоб вони пройшли повторну атестацію.
 - **Телефон softloop'иться після увімкнення підміни версії.** Це пастка версії Android
   вище: поверніть `spoof_version` на `never`.
-- **WebUI не відкривається на Magisk.** Використайте [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) або [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases).
+- **WebUI не відкривається на Magisk.** Використайте [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) або [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) або [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases).
 
 <!-- doc-footer -->
 
 ---
 
-> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](CONTRIBUTING)._
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._

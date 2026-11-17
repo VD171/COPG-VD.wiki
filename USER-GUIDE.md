@@ -1,4 +1,4 @@
-**Languages:** English | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](in-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
+**Languages:** English | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](id-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Українська](uk-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
 
 ---
 
@@ -18,7 +18,7 @@ for how it works inside, see [ARCHITECTURE.md](ARCHITECTURE).
    GooglePhotosUnlimited.
 
 Open the WebUI from your root manager to drive the module. Magisk users open it with
-[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) or [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases). Everything
+[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) or [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) or [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases). Everything
 can also be edited directly in `/data/adb/COPG-VD/COPG-VD.json`.
 
 ## Who sees the spoof (scope)
@@ -142,7 +142,7 @@ It makes no network request; everything it needs ships inside the module.
   Google Play services so it re-attests.
 - **The phone softloops after enabling version spoofing.** That is the Android version
   trap above: set `spoof_version` back to `never`.
-- **The WebUI will not open on Magisk.** Use [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) or [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases).
+- **The WebUI will not open on Magisk.** Use [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) or [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) or [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases).
 
 <!-- doc-footer -->
 

@@ -1,4 +1,4 @@
-> **Languages:** [English](CONFIGURATION) · [العربية](CONFIGURATION) · [Čeština](CONFIGURATION) · [Deutsch](CONFIGURATION) · [Español](CONFIGURATION) · [فارسی](CONFIGURATION) · [Français](CONFIGURATION) · [हिन्दी](CONFIGURATION) · [Bahasa Indonesia](CONFIGURATION) · [Italiano](CONFIGURATION) · [日本語](CONFIGURATION) · [한국어](CONFIGURATION) · [Nederlands](CONFIGURATION) · [Polski](CONFIGURATION) · [Português](CONFIGURATION) · [Русский](CONFIGURATION) · [Svenska](CONFIGURATION) · [ไทย](CONFIGURATION) · [Türkçe](CONFIGURATION) · Українська · [Tiếng Việt](CONFIGURATION) · [中文](CONFIGURATION)
+**Languages:** [English](CONFIGURATION) | [العربية](ar-CONFIGURATION) | [Čeština](cs-CONFIGURATION) | [Deutsch](de-CONFIGURATION) | [Español](es-CONFIGURATION) | [فارسی](fa-CONFIGURATION) | [Français](fr-CONFIGURATION) | [हिन्दी](hi-CONFIGURATION) | [Bahasa Indonesia](id-CONFIGURATION) | [Italiano](it-CONFIGURATION) | [日本語](ja-CONFIGURATION) | [한국어](ko-CONFIGURATION) | [Nederlands](nl-CONFIGURATION) | [Polski](pl-CONFIGURATION) | [Português](pt-CONFIGURATION) | [Русский](ru-CONFIGURATION) | [Svenska](sv-CONFIGURATION) | [ไทย](th-CONFIGURATION) | [Türkçe](tr-CONFIGURATION) | Українська | [Tiếng Việt](vi-CONFIGURATION) | [中文](zh-CONFIGURATION)
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Ключ | Тип | Значення |
 |---|---|---|
-| `scope_mode` | string | `playstore` (за замовчуванням), `global`, `whitelist` або `blacklist`. Див. [USER-GUIDE.md](USER-GUIDE). |
+| `scope_mode` | string | `playstore` (за замовчуванням), `global`, `whitelist` або `blacklist`. Див. [USER-GUIDE.md](uk-USER-GUIDE). |
 | `scope_whitelist` | array | Пакети, що отримують підміну, коли `scope_mode` це `whitelist`. |
 | `scope_blacklist` | array | Пакети, виключені, коли `scope_mode` це `blacklist`. |
 | `COPG-VD` | object | Профіль: поля Build для подання (див. нижче). |
@@ -55,7 +55,7 @@
 > **Група версії особлива.** `ANDROID_VERSION`, `SDK_INT`, `SDK_FULL` і `CODENAME`
 > описують вашу ROM, а не підмінений пристрій. Їх підвищення softloop'ить телефон. Їх немає
 > у постаченому профілі, і вони застосовуються лише коли це дозволяє `COPG-VD-Settings.spoof_version` -
-> див. [USER-GUIDE.md](USER-GUIDE#the-android-version-trap).
+> див. [USER-GUIDE.md](uk-USER-GUIDE#the-android-version-trap).
 
 ### Стани полів
 
@@ -118,4 +118,4 @@
 
 ---
 
-> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](CONTRIBUTING)._
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._

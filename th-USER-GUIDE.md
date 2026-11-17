@@ -1,4 +1,4 @@
-**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](in-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | ไทย | [Türkçe](tr-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
+**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](id-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | ไทย | [Türkçe](tr-USER-GUIDE) | [Українська](uk-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
 
 ---
 
@@ -18,7 +18,7 @@ COPG-VD เขียนทับลายนิ้วมือ (fingerprint) แ
    GooglePhotosUnlimited
 
 เปิด WebUI จากตัวจัดการ root ของคุณเพื่อควบคุมโมดูล ผู้ใช้ Magisk เปิดด้วย
-[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) หรือ [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) ทุกอย่าง
+[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) หรือ [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) หรือ [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases) ทุกอย่าง
 ยังสามารถแก้ไขได้โดยตรงใน `/data/adb/COPG-VD/COPG-VD.json`
 
 ## ใครเห็นการปลอม (ขอบเขต)
@@ -142,7 +142,7 @@ Android version** (`COPG-VD-Settings.spoof_version`) ตัดสินว่า
   Google Play services เพื่อให้มัน re-attest
 - **โทรศัพท์ softloop หลังเปิดการปลอมเวอร์ชัน** นั่นคือกับดักเวอร์ชัน Android
   ด้านบน: ตั้ง `spoof_version` กลับเป็น `never`
-- **WebUI ไม่เปิดบน Magisk** ใช้ [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) หรือ [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases)
+- **WebUI ไม่เปิดบน Magisk** ใช้ [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) หรือ [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) หรือ [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases)
 
 <!-- doc-footer -->
 

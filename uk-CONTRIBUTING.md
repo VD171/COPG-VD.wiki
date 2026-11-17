@@ -1,4 +1,4 @@
-> **Languages:** [English](CONTRIBUTING) · [العربية](CONTRIBUTING) · [Čeština](CONTRIBUTING) · [Deutsch](CONTRIBUTING) · [Español](CONTRIBUTING) · [فارسی](CONTRIBUTING) · [Français](CONTRIBUTING) · [हिन्दी](CONTRIBUTING) · [Bahasa Indonesia](CONTRIBUTING) · [Italiano](CONTRIBUTING) · [日本語](CONTRIBUTING) · [한국어](CONTRIBUTING) · [Nederlands](CONTRIBUTING) · [Polski](CONTRIBUTING) · [Português](CONTRIBUTING) · [Русский](CONTRIBUTING) · [Svenska](CONTRIBUTING) · [ไทย](CONTRIBUTING) · [Türkçe](CONTRIBUTING) · Українська · [Tiếng Việt](CONTRIBUTING) · [中文](CONTRIBUTING)
+**Languages:** [English](CONTRIBUTING) | [العربية](ar-CONTRIBUTING) | [Čeština](cs-CONTRIBUTING) | [Deutsch](de-CONTRIBUTING) | [Español](es-CONTRIBUTING) | [فارسی](fa-CONTRIBUTING) | [Français](fr-CONTRIBUTING) | [हिन्दी](hi-CONTRIBUTING) | [Bahasa Indonesia](id-CONTRIBUTING) | [Italiano](it-CONTRIBUTING) | [日本語](ja-CONTRIBUTING) | [한국어](ko-CONTRIBUTING) | [Nederlands](nl-CONTRIBUTING) | [Polski](pl-CONTRIBUTING) | [Português](pt-CONTRIBUTING) | [Русский](ru-CONTRIBUTING) | [Svenska](sv-CONTRIBUTING) | [ไทย](th-CONTRIBUTING) | [Türkçe](tr-CONTRIBUTING) | Українська | [Tiếng Việt](vi-CONTRIBUTING) | [中文](zh-CONTRIBUTING)
 
 ---
 
@@ -12,8 +12,8 @@
 COPG-VD це **підмінник пристрою на Zygisk**: невелика нативна бібліотека, яка
 впроваджується в процеси застосунків, щоб переписати відбиток пристрою та build,
 плюс WebUI на чистому JS для керування ним. Це форк COPG (від AlirezaParsi), який
-супроводжує VD171 за ліцензією Apache-2.0. Див. [ARCHITECTURE.md](ARCHITECTURE)
-та [FILE-STRUCTURE.md](FILE-STRUCTURE).
+супроводжує VD171 за ліцензією Apache-2.0. Див. [ARCHITECTURE.md](uk-ARCHITECTURE)
+та [FILE-STRUCTURE.md](uk-FILE-STRUCTURE).
 
 Типово він обмежує підміну стеком Google Play через Zygisk, тож це легша та
 надійніша альтернатива PlayIntegrityFix.
@@ -23,21 +23,21 @@ COPG-VD це **підмінник пристрою на Zygisk**: невелик
 Асистенти та агенти на основі ШІ тут повноправні контриб'ютори, а не щось другорядне.
 
 - Проєкт зроблено читабельним: конфігурація це єдиний файл JSON
-  (`/data/adb/COPG-VD.json`, задокументований у [CONFIGURATION.md](CONFIGURATION)),
-  рушії малі й самодостатні, а розкладку описано в [FILE-STRUCTURE.md](FILE-STRUCTURE).
+  (`/data/adb/COPG-VD.json`, задокументований у [CONFIGURATION.md](uk-CONFIGURATION)),
+  рушії малі й самодостатні, а розкладку описано в [FILE-STRUCTURE.md](uk-FILE-STRUCTURE).
 - Патчі, створені за допомогою ШІ, переглядаються та приймаються на тих самих умовах,
   що й будь-які інші, за коректністю, ясністю та домовленостями нижче, а не за тим,
   хто (чи що) їх написав.
 - Однакова планка для всіх: справжня функція ніколи не послаблюється, підміна
   лишається узгодженою, і нічого таємного чи специфічного для пристрою не потрапляє
-  в репозиторій (див. [.gitignore](.gitignore)).
+  в репозиторій (див. [.gitignore](../../.gitignore)).
 
 ## Налаштування для розробки
 
 - Вам потрібен пристрій або емулятор з root та Zygisk (KernelSU, APatch чи Magisk)
   для тестування.
 - Зберіть нативну бібліотеку для кожного ABI за допомогою NDK (r29) та CMake, див.
-  крок `Build zygisk libraries` у [`.github/workflows/COPG-VD.yml`](.github/workflows/COPG-VD.yml)
+  крок `Build zygisk libraries` у [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml)
   щодо точної команди. CI збирає всі три ABI за вас.
 - Зберіть прошиваний zip: скопіюйте зібраний `libspoof.so` у `module/zygisk/<abi>.so`,
   потім `cd module && zip -r9 ../COPG-VD-dev.zip .` і прошийте його.
@@ -69,7 +69,7 @@ COPG-VD це **підмінник пристрою на Zygisk**: невелик
 - Тримайте PR зосередженими. Опишіть що і чому.
 - Підписуйте свої коміти (DCO): `git commit -s` (додає `Signed-off-by:`).
 - CI має лишатися зеленим. Будьте доброзичливими в рев'ю, див.
-  [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT).
+  [CODE_OF_CONDUCT.md](uk-CODE_OF_CONDUCT).
 
 ## Гарні перші задачі
 
@@ -80,4 +80,4 @@ COPG-VD це **підмінник пристрою на Zygisk**: невелик
 
 ---
 
-> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](CONTRIBUTING)._
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._
