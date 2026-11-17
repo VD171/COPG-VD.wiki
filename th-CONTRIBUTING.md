@@ -27,13 +27,13 @@ COPG-VD เป็น **ตัวปลอมอุปกรณ์ Zygisk (Zygisk
 - แพตช์ที่ช่วยเหลือโดย AI ถูกตรวจสอบและยอมรับในเงื่อนไขเดียวกับตัวอื่น: โดย
   ความถูกต้อง ความชัดเจน และธรรมเนียมด้านล่าง ไม่ใช่โดยใคร (หรือสิ่งใด) เขียนมัน
 - มาตรฐานเดียวกันสำหรับทุกคน: ฟีเจอร์จริงไม่เคยถูกทำให้อ่อนลง การปลอมคงความสอดคล้อง และ
-  ไม่มีอะไรที่เป็นความลับหรือเฉพาะอุปกรณ์เข้าสู่ repo (ดู [.gitignore](../../.gitignore))
+  ไม่มีอะไรที่เป็นความลับหรือเฉพาะอุปกรณ์เข้าสู่ repo (ดู [.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore))
 
 ## การตั้งค่าสำหรับนักพัฒนา
 
 - คุณต้องมีอุปกรณ์ที่ root แล้วหรือ emulator ที่มี Zygisk (KernelSU, APatch หรือ Magisk) เพื่อทดสอบ
 - Build ไลบรารี native ต่อ ABI ด้วย NDK (r29) และ CMake: ดูขั้นตอน `Build zygisk
-  libraries` ใน [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml) สำหรับ
+  libraries` ใน [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml) สำหรับ
   คำสั่งที่แน่นอน CI build ทั้งสาม ABI ให้คุณ
 - Build zip ที่แฟลชได้: คัดลอก `libspoof.so` ที่ build แล้วไปยัง `module/zygisk/<abi>.so` จากนั้น
   `cd module && zip -r9 ../COPG-VD-dev.zip .` แล้วแฟลชมัน

@@ -27,13 +27,13 @@ AI-assistenter och agenter är förstklassiga bidragsgivare här, inte en eftert
 - AI-assisterade patchar granskas och accepteras på samma villkor som alla andra: efter
   korrekthet, tydlighet och konventionerna nedan, inte efter vem (eller vad) som skrev dem.
 - Samma ribba för alla: en riktig funktion försvagas aldrig, spoofen förblir koherent, och
-  inget hemligt eller enhetsspecifikt hamnar i repot (se [.gitignore](../../.gitignore)).
+  inget hemligt eller enhetsspecifikt hamnar i repot (se [.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore)).
 
 ## Utvecklingsuppsättning
 
 - Du behöver en rootad enhet eller emulator med Zygisk (KernelSU, APatch eller Magisk) för att testa.
 - Bygg det nativa biblioteket per ABI med NDK (r29) och CMake: se steget `Build zygisk
-  libraries` i [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml) för det
+  libraries` i [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml) för det
   exakta kommandot. CI bygger alla tre ABI:er åt dig.
 - Bygg en flashbar zip: kopiera det byggda `libspoof.so` till `module/zygisk/<abi>.so`, sedan
   `cd module && zip -r9 ../COPG-VD-dev.zip .` och flasha den.

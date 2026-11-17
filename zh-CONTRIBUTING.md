@@ -27,13 +27,13 @@ AI 助手和智能体在这里是一等的贡献者，而不是事后才考虑�
 - 由 AI 协助的补丁与任何其他补丁按同样的条件被审查和接受: 依据正确性、清晰度和下面的约定，
   而不是依据是谁（或什么）写的。
 - 对所有人同一条标准：一个真实功能绝不被削弱，伪装保持一致，并且没有任何机密的或设备专属的
-  东西进入仓库（参见 [.gitignore](../../.gitignore)）。
+  东西进入仓库（参见 [.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore)）。
 
 ## 开发环境搭建
 
 - 你需要一台已 root 的设备或带 Zygisk（KernelSU、APatch 或 Magisk）的模拟器来测试。
 - 用 NDK（r29）和 CMake 按 ABI 构建原生库: 确切命令参见
-  [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml) 中的 `Build zygisk
+  [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml) 中的 `Build zygisk
   libraries` 步骤。CI 会为你构建全部三个 ABI。
 - 构建一个可刷入的 zip：把构建好的 `libspoof.so` 复制到 `module/zygisk/<abi>.so`，然后
   `cd module && zip -r9 ../COPG-VD-dev.zip .`，并刷入它。

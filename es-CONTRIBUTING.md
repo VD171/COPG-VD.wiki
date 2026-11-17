@@ -32,14 +32,14 @@ tardía.
   escribió.
 - El mismo listón para todos: una función real nunca se debilita, el spoof se mantiene
   coherente, y nada secreto o específico del dispositivo llega al repo (consulta el
-  [.gitignore](../../.gitignore)).
+  [.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore)).
 
 ## Configuración de desarrollo
 
 - Necesitas un dispositivo rooteado o un emulador con Zygisk (KernelSU, APatch o Magisk) para
   probar.
 - Compila la biblioteca nativa por ABI con el NDK (r29) y CMake: consulta el paso `Build
-  zygisk libraries` en [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml) para
+  zygisk libraries` en [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml) para
   el comando exacto. CI compila las tres ABIs por ti.
 - Compila un zip flasheable: copia el `libspoof.so` compilado en `module/zygisk/<abi>.so`,
   luego `cd module && zip -r9 ../COPG-VD-dev.zip .` y flashéalo.

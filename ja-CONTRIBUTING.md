@@ -27,13 +27,13 @@ AI アシスタントとエージェントは、ここでは後付けではな�
 - AI 支援によるパッチは、他のものと同じ条件でレビューされ受け入れられます: 誰が(または何が)
   書いたかではなく、正確さ、明瞭さ、そして下記の慣習によって。
 - 全員に同じ基準: 本物の機能は決して弱められず、スプーフは一貫性を保ち、秘密のものや
-  デバイス固有のものは何もリポジトリに入りません([.gitignore](../../.gitignore) を参照)。
+  デバイス固有のものは何もリポジトリに入りません([.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore) を参照)。
 
 ## 開発セットアップ
 
 - テストには Zygisk(KernelSU、APatch または Magisk)を備えた root 化されたデバイスまたはエミュレーターが必要です。
 - NDK(r29)と CMake で ABI ごとにネイティブライブラリをビルドします: 正確なコマンドについては
-  [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml) の `Build zygisk
+  [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml) の `Build zygisk
   libraries` ステップを参照してください。CI はあなたのために 3 つの ABI すべてをビルドします。
 - フラッシュ可能な zip をビルドします: ビルドされた `libspoof.so` を `module/zygisk/<abi>.so` にコピーし、
   次に `cd module && zip -r9 ../COPG-VD-dev.zip .` してフラッシュします。

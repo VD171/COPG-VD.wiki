@@ -30,14 +30,14 @@ Asisten dan agen AI di sini adalah kontributor kelas satu, bukan sekadar pelengk
   apa) yang menulisnya.
 - Standar yang sama untuk semua: fitur yang nyata tidak pernah dilemahkan, spoof tetap
   koheren, dan tidak ada yang rahasia atau spesifik perangkat yang masuk ke repositori (lihat
-  [.gitignore](../../.gitignore)).
+  [.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore)).
 
 ## Penyiapan dev
 
 - Anda memerlukan perangkat atau emulator yang di-root dengan Zygisk (KernelSU, APatch atau
   Magisk) untuk menguji.
 - Bangun library native per ABI dengan NDK (r29) dan CMake: lihat langkah `Build zygisk
-  libraries` di [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml) untuk
+  libraries` di [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml) untuk
   perintah yang tepat. CI membangun ketiga ABI untuk Anda.
 - Bangun zip yang dapat di-flash: salin `libspoof.so` yang sudah dibangun ke
   `module/zygisk/<abi>.so`, lalu `cd module && zip -r9 ../COPG-VD-dev.zip .` dan flash.

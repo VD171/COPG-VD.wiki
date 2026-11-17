@@ -27,14 +27,14 @@ AI asistenti a agenti jsou zde prvotřídní přispěvatelé, ne dodatečný ná
 - Patche s pomocí AI jsou posuzovány a přijímány za stejných podmínek jako jakékoli jiné -
   podle správnosti, srozumitelnosti a konvencí níže, ne podle toho, kdo (nebo co) je napsal.
 - Stejná laťka pro všechny: skutečná funkce se nikdy neoslabuje, spoof zůstává koherentní a
-  nic tajného nebo specifického pro zařízení nepřistane v repozitáři (viz [.gitignore](../../.gitignore)).
+  nic tajného nebo specifického pro zařízení nepřistane v repozitáři (viz [.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore)).
 
 ## Nastavení pro vývoj
 
 - Pro testování potřebujete rootnuté zařízení nebo emulátor se Zygiskem (KernelSU, APatch
   nebo Magisk).
 - Sestavte nativní knihovnu per ABI pomocí NDK (r29) a CMake: přesný příkaz viz krok
-  `Build zygisk libraries` v [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml).
+  `Build zygisk libraries` v [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml).
   CI sestaví všechny tři ABI za vás.
 - Sestavte flashovatelný zip: zkopírujte sestavené `libspoof.so` do `module/zygisk/<abi>.so`,
   pak `cd module && zip -r9 ../COPG-VD-dev.zip .` a nahrajte jej.

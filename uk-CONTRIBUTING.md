@@ -30,14 +30,14 @@ COPG-VD це **підмінник пристрою на Zygisk**: невелик
   хто (чи що) їх написав.
 - Однакова планка для всіх: справжня функція ніколи не послаблюється, підміна
   лишається узгодженою, і нічого таємного чи специфічного для пристрою не потрапляє
-  в репозиторій (див. [.gitignore](../../.gitignore)).
+  в репозиторій (див. [.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore)).
 
 ## Налаштування для розробки
 
 - Вам потрібен пристрій або емулятор з root та Zygisk (KernelSU, APatch чи Magisk)
   для тестування.
 - Зберіть нативну бібліотеку для кожного ABI за допомогою NDK (r29) та CMake, див.
-  крок `Build zygisk libraries` у [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml)
+  крок `Build zygisk libraries` у [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml)
   щодо точної команди. CI збирає всі три ABI за вас.
 - Зберіть прошиваний zip: скопіюйте зібраний `libspoof.so` у `module/zygisk/<abi>.so`,
   потім `cd module && zip -r9 ../COPG-VD-dev.zip .` і прошийте його.

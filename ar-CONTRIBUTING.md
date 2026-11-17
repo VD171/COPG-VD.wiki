@@ -27,13 +27,13 @@ COPG-VD هو **منتحِل جهاز بتقنية Zygisk**: مكتبة أصلي�
 - تُراجع الرقع (patches) المساعَدة بالذكاء الاصطناعي وتُقبل بالشروط نفسها كأي رقعة أخرى: حسب
   الصحة والوضوح والقواعد أدناه، لا حسب من (أو ما) كتبها.
 - المعيار نفسه للجميع: لا تُضعَف ميزة حقيقية أبداً، ويبقى الانتحال متسقاً،
-  ولا يصل أي شيء سرّي أو خاص بالجهاز إلى المستودع (راجع [.gitignore](../../.gitignore)).
+  ولا يصل أي شيء سرّي أو خاص بالجهاز إلى المستودع (راجع [.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore)).
 
 ## إعداد بيئة التطوير
 
 - تحتاج إلى جهاز مُروَّت (rooted) أو محاكٍ مع Zygisk (KernelSU أو APatch أو Magisk) للاختبار.
 - ابنِ المكتبة الأصلية لكل ABI باستخدام NDK (r29) وCMake: راجع خطوة `Build zygisk
-  libraries` في [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml) لمعرفة
+  libraries` في [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml) لمعرفة
   الأمر الدقيق. يبني الـ CI جميع الـ ABIs الثلاثة نيابةً عنك.
 - ابنِ ملف zip قابلاً للتفليش: انسخ `libspoof.so` المبني إلى `module/zygisk/<abi>.so`، ثم
   `cd module && zip -r9 ../COPG-VD-dev.zip .` ثم فلِّشه.

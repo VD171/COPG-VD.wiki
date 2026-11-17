@@ -27,13 +27,13 @@ Asystenci i agenci AI są tu pełnoprawnymi współtwórcami, a nie dodatkiem.
 - Łatki wspierane przez AI są recenzowane i akceptowane na tych samych warunkach co każde inne: według
   poprawności, przejrzystości i poniższych konwencji, a nie według tego, kto (lub co) je napisał.
 - Ta sama poprzeczka dla wszystkich: prawdziwa funkcja nigdy nie jest osłabiana, spoof pozostaje spójny, a
-  nic tajnego ani specyficznego dla urządzenia nie trafia do repozytorium (zobacz [.gitignore](../../.gitignore)).
+  nic tajnego ani specyficznego dla urządzenia nie trafia do repozytorium (zobacz [.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore)).
 
 ## Konfiguracja deweloperska
 
 - Potrzebujesz zrootowanego urządzenia lub emulatora z Zygisk (KernelSU, APatch lub Magisk) do testów.
 - Zbuduj natywną bibliotekę per ABI za pomocą NDK (r29) i CMake: zobacz krok `Build zygisk
-  libraries` w [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml) po
+  libraries` w [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml) po
   dokładne polecenie. CI buduje wszystkie trzy ABI za Ciebie.
 - Zbuduj zip do flashowania: skopiuj zbudowany `libspoof.so` do `module/zygisk/<abi>.so`, następnie
   `cd module && zip -r9 ../COPG-VD-dev.zip .` i zainstaluj go (flash).

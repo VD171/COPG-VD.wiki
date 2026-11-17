@@ -27,13 +27,13 @@ AI assistants and agents are first-class contributors here, not an afterthought.
 - AI-assisted patches are reviewed and accepted on the same terms as any other - by
   correctness, clarity and the conventions below, not by who (or what) wrote them.
 - Same bar for everyone: a real feature is never weakened, the spoof stays coherent, and
-  nothing secret or device-specific lands in the repo (see the [.gitignore](.gitignore)).
+  nothing secret or device-specific lands in the repo (see the [.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore)).
 
 ## Dev setup
 
 - You need a rooted device or emulator with Zygisk (KernelSU, APatch or Magisk) to test.
 - Build the native library per ABI with the NDK (r29) and CMake - see the `Build zygisk
-  libraries` step in [`.github/workflows/COPG-VD.yml`](.github/workflows/COPG-VD.yml) for
+  libraries` step in [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml) for
   the exact command. CI builds all three ABIs for you.
 - Build a flashable zip: copy the built `libspoof.so` into `module/zygisk/<abi>.so`, then
   `cd module && zip -r9 ../COPG-VD-dev.zip .` and flash it.

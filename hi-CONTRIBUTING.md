@@ -28,13 +28,13 @@ AI सहायक और एजेंट यहाँ प्रथम-श्र
 - AI-सहायता प्राप्त पैच की समीक्षा और स्वीकृति किसी भी अन्य के समान शर्तों पर होती है: शुद्धता,
   स्पष्टता और नीचे दी गई परंपराओं से, न कि इससे कि किसने (या किसने) उन्हें लिखा।
 - सबके लिए समान मानदंड: एक वास्तविक फ़ीचर कभी कमज़ोर नहीं किया जाता, spoof सुसंगत रहता है, और कुछ भी
-  गुप्त या डिवाइस-विशिष्ट रिपॉज़िटरी में नहीं उतरता (देखें [.gitignore](../../.gitignore))।
+  गुप्त या डिवाइस-विशिष्ट रिपॉज़िटरी में नहीं उतरता (देखें [.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore))।
 
 ## Dev सेटअप
 
 - परीक्षण के लिए आपको Zygisk (KernelSU, APatch या Magisk) के साथ एक rooted डिवाइस या एमुलेटर चाहिए।
 - native लाइब्रेरी को प्रति ABI NDK (r29) और CMake के साथ बनाएँ: सटीक कमांड के लिए
-  [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml) में `Build zygisk libraries`
+  [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml) में `Build zygisk libraries`
   चरण देखें। CI आपके लिए तीनों ABI बनाती है।
 - एक flashable zip बनाएँ: बने हुए `libspoof.so` को `module/zygisk/<abi>.so` में कॉपी करें, फिर
   `cd module && zip -r9 ../COPG-VD-dev.zip .` और इसे फ़्लैश करें।

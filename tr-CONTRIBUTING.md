@@ -30,14 +30,14 @@ bir şey değil.
 - AI destekli yamalar, herhangi bir diğeriyle aynı koşullarda incelenir ve kabul edilir -
   doğruluk, netlik ve aşağıdaki kurallara göre, kim (ya da ne) yazdığına göre değil.
 - Herkes için aynı çıta: gerçek bir özellik asla zayıflatılmaz, sahteleme tutarlı kalır ve
-  depoya gizli veya cihaza özgü hiçbir şey girmez (bkz. [.gitignore](../../.gitignore)).
+  depoya gizli veya cihaza özgü hiçbir şey girmez (bkz. [.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore)).
 
 ## Geliştirme kurulumu
 
 - Test etmek için Zygisk'li (KernelSU, APatch veya Magisk) root'lanmış bir cihaza veya
   emülatöre ihtiyacınız var.
 - Native kütüphaneyi ABI başına NDK (r29) ve CMake ile derleyin: tam komut için
-  [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml) içindeki `Build zygisk
+  [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml) içindeki `Build zygisk
   libraries` adımına bakın. CI her üç ABI'yi sizin için derler.
 - Flash edilebilir bir zip derleyin: derlenen `libspoof.so` dosyasını `module/zygisk/<abi>.so`
   içine kopyalayın, ardından `cd module && zip -r9 ../COPG-VD-dev.zip .` yapın ve flash edin.

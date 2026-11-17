@@ -27,13 +27,13 @@ AI 어시스턴트와 에이전트는 여기서 나중에 생각난 것이 아�
 - AI 지원 패치는 다른 것과 동일한 조건으로 검토되고 수락됩니다: 누가(또는 무엇이) 작성했는지가
   아니라 정확성, 명확성, 아래의 관례에 따라.
 - 모두에게 동일한 기준: 실제 기능은 절대 약화되지 않고, 스푸핑은 일관성을 유지하며, 비밀스럽거나
-  디바이스별인 것은 아무것도 리포지토리에 들어가지 않습니다([.gitignore](../../.gitignore) 참조).
+  디바이스별인 것은 아무것도 리포지토리에 들어가지 않습니다([.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore) 참조).
 
 ## 개발 설정
 
 - 테스트하려면 Zygisk(KernelSU, APatch 또는 Magisk)를 갖춘 루팅된 디바이스나 에뮬레이터가 필요합니다.
 - NDK(r29)와 CMake로 ABI별로 네이티브 라이브러리를 빌드하세요: 정확한 명령은
-  [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml)의 `Build zygisk libraries`
+  [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml)의 `Build zygisk libraries`
   단계를 참조하세요. CI가 당신을 위해 세 가지 ABI 모두를 빌드합니다.
 - 플래시 가능한 zip을 빌드하세요: 빌드된 `libspoof.so`를 `module/zygisk/<abi>.so`로 복사한 다음,
   `cd module && zip -r9 ../COPG-VD-dev.zip .`를 실행하고 플래시하세요.

@@ -31,14 +31,14 @@ Các trợ lý và tác nhân AI là những người đóng góp hạng nhất 
   cái gì) đã viết chúng.
 - Cùng một tiêu chuẩn cho mọi người: một tính năng thật không bao giờ bị làm yếu đi, sự giả
   mạo vẫn nhất quán, và không gì bí mật hay dành riêng cho thiết bị lọt vào repo (xem
-  [.gitignore](../../.gitignore)).
+  [.gitignore](https://github.com/VD171/COPG-VD/blob/main/.gitignore)).
 
 ## Thiết lập phát triển
 
 - Bạn cần một thiết bị đã root hoặc máy ảo có Zygisk (KernelSU, APatch hoặc Magisk) để kiểm
   thử.
 - Build thư viện native theo từng ABI với NDK (r29) và CMake: xem bước `Build zygisk
-  libraries` trong [`.github/workflows/COPG-VD.yml`](../../.github/workflows/COPG-VD.yml) để biết
+  libraries` trong [`.github/workflows/COPG-VD.yml`](https://github.com/VD171/COPG-VD/blob/main/.github/workflows/COPG-VD.yml) để biết
   lệnh chính xác. CI build cả ba ABI cho bạn.
 - Build một tệp zip có thể flash: sao chép `libspoof.so` đã build vào `module/zygisk/<abi>.so`,
   sau đó `cd module && zip -r9 ../COPG-VD-dev.zip .` và flash nó.
