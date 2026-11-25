@@ -2,6 +2,7 @@
 
 ## ar
 
+- [[ar-AI-AGENTS]]
 - [[ar-ARCHITECTURE]]
 - [[ar-CODE_OF_CONDUCT]]
 - [[ar-CONFIGURATION]]
@@ -12,6 +13,7 @@
 
 ## cs
 
+- [[cs-AI-AGENTS]]
 - [[cs-ARCHITECTURE]]
 - [[cs-CODE_OF_CONDUCT]]
 - [[cs-CONFIGURATION]]
@@ -22,6 +24,7 @@
 
 ## de
 
+- [[de-AI-AGENTS]]
 - [[de-ARCHITECTURE]]
 - [[de-CODE_OF_CONDUCT]]
 - [[de-CONFIGURATION]]
@@ -32,6 +35,7 @@
 
 ## es
 
+- [[es-AI-AGENTS]]
 - [[es-ARCHITECTURE]]
 - [[es-CODE_OF_CONDUCT]]
 - [[es-CONFIGURATION]]
@@ -42,6 +46,7 @@
 
 ## fa
 
+- [[fa-AI-AGENTS]]
 - [[fa-ARCHITECTURE]]
 - [[fa-CODE_OF_CONDUCT]]
 - [[fa-CONFIGURATION]]
@@ -52,6 +57,7 @@
 
 ## fr
 
+- [[fr-AI-AGENTS]]
 - [[fr-ARCHITECTURE]]
 - [[fr-CODE_OF_CONDUCT]]
 - [[fr-CONFIGURATION]]
@@ -62,6 +68,7 @@
 
 ## hi
 
+- [[hi-AI-AGENTS]]
 - [[hi-ARCHITECTURE]]
 - [[hi-CODE_OF_CONDUCT]]
 - [[hi-CONFIGURATION]]
@@ -72,6 +79,7 @@
 
 ## id
 
+- [[id-AI-AGENTS]]
 - [[id-ARCHITECTURE]]
 - [[id-CODE_OF_CONDUCT]]
 - [[id-CONFIGURATION]]
@@ -82,6 +90,7 @@
 
 ## it
 
+- [[it-AI-AGENTS]]
 - [[it-ARCHITECTURE]]
 - [[it-CODE_OF_CONDUCT]]
 - [[it-CONFIGURATION]]
@@ -92,6 +101,7 @@
 
 ## ja
 
+- [[ja-AI-AGENTS]]
 - [[ja-ARCHITECTURE]]
 - [[ja-CODE_OF_CONDUCT]]
 - [[ja-CONFIGURATION]]
@@ -102,6 +112,7 @@
 
 ## ko
 
+- [[ko-AI-AGENTS]]
 - [[ko-ARCHITECTURE]]
 - [[ko-CODE_OF_CONDUCT]]
 - [[ko-CONFIGURATION]]
@@ -112,6 +123,7 @@
 
 ## nl
 
+- [[nl-AI-AGENTS]]
 - [[nl-ARCHITECTURE]]
 - [[nl-CODE_OF_CONDUCT]]
 - [[nl-CONFIGURATION]]
@@ -122,6 +134,7 @@
 
 ## pl
 
+- [[pl-AI-AGENTS]]
 - [[pl-ARCHITECTURE]]
 - [[pl-CODE_OF_CONDUCT]]
 - [[pl-CONFIGURATION]]
@@ -132,6 +145,7 @@
 
 ## pt
 
+- [[pt-AI-AGENTS]]
 - [[pt-ARCHITECTURE]]
 - [[pt-CODE_OF_CONDUCT]]
 - [[pt-CONFIGURATION]]
@@ -142,6 +156,7 @@
 
 ## ru
 
+- [[ru-AI-AGENTS]]
 - [[ru-ARCHITECTURE]]
 - [[ru-CODE_OF_CONDUCT]]
 - [[ru-CONFIGURATION]]
@@ -152,6 +167,7 @@
 
 ## sv
 
+- [[sv-AI-AGENTS]]
 - [[sv-ARCHITECTURE]]
 - [[sv-CODE_OF_CONDUCT]]
 - [[sv-CONFIGURATION]]
@@ -162,6 +178,7 @@
 
 ## th
 
+- [[th-AI-AGENTS]]
 - [[th-ARCHITECTURE]]
 - [[th-CODE_OF_CONDUCT]]
 - [[th-CONFIGURATION]]
@@ -172,6 +189,7 @@
 
 ## tr
 
+- [[tr-AI-AGENTS]]
 - [[tr-ARCHITECTURE]]
 - [[tr-CODE_OF_CONDUCT]]
 - [[tr-CONFIGURATION]]
@@ -182,6 +200,7 @@
 
 ## uk
 
+- [[uk-AI-AGENTS]]
 - [[uk-ARCHITECTURE]]
 - [[uk-CODE_OF_CONDUCT]]
 - [[uk-CONFIGURATION]]
@@ -192,6 +211,7 @@
 
 ## vi
 
+- [[vi-AI-AGENTS]]
 - [[vi-ARCHITECTURE]]
 - [[vi-CODE_OF_CONDUCT]]
 - [[vi-CONFIGURATION]]
@@ -202,6 +222,7 @@
 
 ## zh
 
+- [[zh-AI-AGENTS]]
 - [[zh-ARCHITECTURE]]
 - [[zh-CODE_OF_CONDUCT]]
 - [[zh-CONFIGURATION]]
