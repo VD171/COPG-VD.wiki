@@ -165,6 +165,9 @@
 - [[ru-SECURITY]]
 - [[ru-USER-GUIDE]]
 
+## screenshots
+
+
 ## sv
 
 - [[sv-AI-AGENTS]]
