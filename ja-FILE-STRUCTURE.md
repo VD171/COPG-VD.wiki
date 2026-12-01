@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ja-FILE-STRUCTURE) · [العربية](ja-FILE-STRUCTURE) · [Čeština](ja-FILE-STRUCTURE) · [Deutsch](ja-FILE-STRUCTURE) · [Español](ja-FILE-STRUCTURE) · [فارسی](ja-FILE-STRUCTURE) · [Français](ja-FILE-STRUCTURE) · [हिन्दी](ja-FILE-STRUCTURE) · [Bahasa Indonesia](ja-FILE-STRUCTURE) · [Italiano](ja-FILE-STRUCTURE) · 日本語 · [한국어](ja-FILE-STRUCTURE) · [Nederlands](ja-FILE-STRUCTURE) · [Polski](ja-FILE-STRUCTURE) · [Português](ja-FILE-STRUCTURE) · [Русский](ja-FILE-STRUCTURE) · [Svenska](ja-FILE-STRUCTURE) · [ไทย](ja-FILE-STRUCTURE) · [Türkçe](ja-FILE-STRUCTURE) · [Українська](ja-FILE-STRUCTURE) · [Tiếng Việt](ja-FILE-STRUCTURE) · [中文](ja-FILE-STRUCTURE)
+
+---
+
 # ファイル構造
 
 リポジトリ内のすべての場所。

@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ko-CONFIGURATION) · [العربية](ko-CONFIGURATION) · [Čeština](ko-CONFIGURATION) · [Deutsch](ko-CONFIGURATION) · [Español](ko-CONFIGURATION) · [فارسی](ko-CONFIGURATION) · [Français](ko-CONFIGURATION) · [हिन्दी](ko-CONFIGURATION) · [Bahasa Indonesia](ko-CONFIGURATION) · [Italiano](ko-CONFIGURATION) · [日本語](ko-CONFIGURATION) · 한국어 · [Nederlands](ko-CONFIGURATION) · [Polski](ko-CONFIGURATION) · [Português](ko-CONFIGURATION) · [Русский](ko-CONFIGURATION) · [Svenska](ko-CONFIGURATION) · [ไทย](ko-CONFIGURATION) · [Türkçe](ko-CONFIGURATION) · [Українська](ko-CONFIGURATION) · [Tiếng Việt](ko-CONFIGURATION) · [中文](ko-CONFIGURATION)
+
+---
+
 # 설정 레퍼런스
 
 모듈 전체는 하나의 파일 `/data/adb/COPG-VD/COPG-VD.json`으로 구동됩니다. WebUI가 당신을 위해 그것을

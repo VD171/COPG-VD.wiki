@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](tr-USER-GUIDE) · [العربية](tr-USER-GUIDE) · [Čeština](tr-USER-GUIDE) · [Deutsch](tr-USER-GUIDE) · [Español](tr-USER-GUIDE) · [فارسی](tr-USER-GUIDE) · [Français](tr-USER-GUIDE) · [हिन्दी](tr-USER-GUIDE) · [Bahasa Indonesia](tr-USER-GUIDE) · [Italiano](tr-USER-GUIDE) · [日本語](tr-USER-GUIDE) · [한국어](tr-USER-GUIDE) · [Nederlands](tr-USER-GUIDE) · [Polski](tr-USER-GUIDE) · [Português](tr-USER-GUIDE) · [Русский](tr-USER-GUIDE) · [Svenska](tr-USER-GUIDE) · [ไทย](tr-USER-GUIDE) · Türkçe · [Українська](tr-USER-GUIDE) · [Tiếng Việt](tr-USER-GUIDE) · [中文](tr-USER-GUIDE)
+
+---
+
 # Kullanıcı Kılavuzu
 
 COPG-VD, seçtiğiniz uygulamaların gerçek cihazınız yerine bir Pixel görmesi için cihaz
@@ -136,7 +164,7 @@ Yapılandırmayı elle her düzenlediğinizde çalıştırın.
   güncellemesi ve Diagnostics raporu (bir hata raporu için yararlı olan her şeyi okumak ve
   dışa aktarmak için tek bir düğme).
 
-Hiçbir ağ isteği yapmaz, ihtiyacı olan her şey modülün içinde gelir.
+İhtiyacı olan her şey modülün içinde gelir; yalnızca güncelleme işlevleri, siz onları kullandığınızda internete erişir.
 
 ## Sorun giderme
 

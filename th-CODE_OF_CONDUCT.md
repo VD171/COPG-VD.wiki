@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](th-CODE_OF_CONDUCT) · [العربية](th-CODE_OF_CONDUCT) · [Čeština](th-CODE_OF_CONDUCT) · [Deutsch](th-CODE_OF_CONDUCT) · [Español](th-CODE_OF_CONDUCT) · [فارسی](th-CODE_OF_CONDUCT) · [Français](th-CODE_OF_CONDUCT) · [हिन्दी](th-CODE_OF_CONDUCT) · [Bahasa Indonesia](th-CODE_OF_CONDUCT) · [Italiano](th-CODE_OF_CONDUCT) · [日本語](th-CODE_OF_CONDUCT) · [한국어](th-CODE_OF_CONDUCT) · [Nederlands](th-CODE_OF_CONDUCT) · [Polski](th-CODE_OF_CONDUCT) · [Português](th-CODE_OF_CONDUCT) · [Русский](th-CODE_OF_CONDUCT) · [Svenska](th-CODE_OF_CONDUCT) · ไทย · [Türkçe](th-CODE_OF_CONDUCT) · [Українська](th-CODE_OF_CONDUCT) · [Tiếng Việt](th-CODE_OF_CONDUCT) · [中文](th-CODE_OF_CONDUCT)
+
+---
+
 # จรรยาบรรณ
 
 เราต้องการให้ COPG-VD เป็นโครงการที่ต้อนรับผู้คน จงเคารพกัน สันนิษฐานว่ามีเจตนาดี และคง

@@ -2,11 +2,39 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ja-ARCHITECTURE) · [العربية](ja-ARCHITECTURE) · [Čeština](ja-ARCHITECTURE) · [Deutsch](ja-ARCHITECTURE) · [Español](ja-ARCHITECTURE) · [فارسی](ja-ARCHITECTURE) · [Français](ja-ARCHITECTURE) · [हिन्दी](ja-ARCHITECTURE) · [Bahasa Indonesia](ja-ARCHITECTURE) · [Italiano](ja-ARCHITECTURE) · 日本語 · [한국어](ja-ARCHITECTURE) · [Nederlands](ja-ARCHITECTURE) · [Polski](ja-ARCHITECTURE) · [Português](ja-ARCHITECTURE) · [Русский](ja-ARCHITECTURE) · [Svenska](ja-ARCHITECTURE) · [ไทย](ja-ARCHITECTURE) · [Türkçe](ja-ARCHITECTURE) · [Українська](ja-ARCHITECTURE) · [Tiếng Việt](ja-ARCHITECTURE) · [中文](ja-ARCHITECTURE)
+
+---
+
 # アーキテクチャ
 
 COPG-VD は Zygisk モジュールです: Zygisk ローダーが zygote に注入し、そこからアプリプロセスに
 注入する小さなネイティブライブラリ(`libspoof.so`)です。その役割は、対象とするプロセスに
-選択したデバイス identity を提示することだけです。アプリは存在せず、オプションのプロファイル取得を
+選択したデバイス identity を提示することだけです。アプリは存在せず、オプションのプロファイルおよびアップデートの取得を
 除けば、ネットワークもありません。
 
 ## ライフサイクル

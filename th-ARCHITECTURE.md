@@ -2,12 +2,40 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](th-ARCHITECTURE) · [العربية](th-ARCHITECTURE) · [Čeština](th-ARCHITECTURE) · [Deutsch](th-ARCHITECTURE) · [Español](th-ARCHITECTURE) · [فارسی](th-ARCHITECTURE) · [Français](th-ARCHITECTURE) · [हिन्दी](th-ARCHITECTURE) · [Bahasa Indonesia](th-ARCHITECTURE) · [Italiano](th-ARCHITECTURE) · [日本語](th-ARCHITECTURE) · [한국어](th-ARCHITECTURE) · [Nederlands](th-ARCHITECTURE) · [Polski](th-ARCHITECTURE) · [Português](th-ARCHITECTURE) · [Русский](th-ARCHITECTURE) · [Svenska](th-ARCHITECTURE) · ไทย · [Türkçe](th-ARCHITECTURE) · [Українська](th-ARCHITECTURE) · [Tiếng Việt](th-ARCHITECTURE) · [中文](th-ARCHITECTURE)
+
+---
+
 # สถาปัตยกรรม
 
 COPG-VD เป็นโมดูล Zygisk: ไลบรารี native ขนาดเล็ก (`libspoof.so`) ที่ตัวโหลด Zygisk
 ฉีดเข้าไปใน zygote และจากตรงนั้นเข้าไปในโปรเซสของแอป ทั้งหมดที่มันทำคือการนำเสนอ
 ตัวตนอุปกรณ์ที่เลือกให้กับโปรเซสที่คุณกำหนดเป้าหมาย ไม่มีแอป และนอกจากการดึง
-โปรไฟล์ที่เป็นทางเลือกแล้ว ก็ไม่มีเครือข่าย
+โปรไฟล์ที่เป็นทางเลือกและการอัปเดตแล้ว ก็ไม่มีเครือข่าย
 
 ## วงจรชีวิต
 

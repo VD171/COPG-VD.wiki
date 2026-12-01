@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](id-USER-GUIDE) · [العربية](id-USER-GUIDE) · [Čeština](id-USER-GUIDE) · [Deutsch](id-USER-GUIDE) · [Español](id-USER-GUIDE) · [فارسی](id-USER-GUIDE) · [Français](id-USER-GUIDE) · [हिन्दी](id-USER-GUIDE) · Bahasa Indonesia · [Italiano](id-USER-GUIDE) · [日本語](id-USER-GUIDE) · [한국어](id-USER-GUIDE) · [Nederlands](id-USER-GUIDE) · [Polski](id-USER-GUIDE) · [Português](id-USER-GUIDE) · [Русский](id-USER-GUIDE) · [Svenska](id-USER-GUIDE) · [ไทย](id-USER-GUIDE) · [Türkçe](id-USER-GUIDE) · [Українська](id-USER-GUIDE) · [Tiếng Việt](id-USER-GUIDE) · [中文](id-USER-GUIDE)
+
+---
+
 # Panduan Pengguna
 
 COPG-VD menulis ulang fingerprint dan build perangkat sehingga aplikasi yang Anda pilih
@@ -135,8 +163,7 @@ Opsional, tetapi cara mudah untuk mengendalikan segalanya. Lima tab:
   laporan Diagnostics (satu tombol untuk membaca dan mengekspor semua yang berguna untuk
   laporan bug).
 
-Ia tidak membuat permintaan jaringan apa pun, semua yang dibutuhkannya disertakan di dalam
-modul.
+Semua yang dibutuhkannya disertakan di dalam modul; hanya fitur pembaruannya yang mengakses internet saat Anda menggunakannya.
 
 ## Pemecahan masalah
 

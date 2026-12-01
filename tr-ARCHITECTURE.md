@@ -2,12 +2,40 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](tr-ARCHITECTURE) · [العربية](tr-ARCHITECTURE) · [Čeština](tr-ARCHITECTURE) · [Deutsch](tr-ARCHITECTURE) · [Español](tr-ARCHITECTURE) · [فارسی](tr-ARCHITECTURE) · [Français](tr-ARCHITECTURE) · [हिन्दी](tr-ARCHITECTURE) · [Bahasa Indonesia](tr-ARCHITECTURE) · [Italiano](tr-ARCHITECTURE) · [日本語](tr-ARCHITECTURE) · [한국어](tr-ARCHITECTURE) · [Nederlands](tr-ARCHITECTURE) · [Polski](tr-ARCHITECTURE) · [Português](tr-ARCHITECTURE) · [Русский](tr-ARCHITECTURE) · [Svenska](tr-ARCHITECTURE) · [ไทย](tr-ARCHITECTURE) · Türkçe · [Українська](tr-ARCHITECTURE) · [Tiếng Việt](tr-ARCHITECTURE) · [中文](tr-ARCHITECTURE)
+
+---
+
 # Mimari
 
 COPG-VD bir Zygisk modülüdür: Zygisk yükleyicisinin zygote'a ve oradan uygulama
 süreçlerine enjekte ettiği küçük bir native kütüphane (`libspoof.so`). Yaptığı tek şey,
 hedeflediğiniz süreçlere seçilen bir cihaz kimliğini sunmaktır. Bir uygulama yoktur ve
-isteğe bağlı profil getirme dışında ağ yoktur.
+isteğe bağlı profil ve güncelleme getirmeleri dışında ağ yoktur.
 
 ## Yaşam döngüsü
 

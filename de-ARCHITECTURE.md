@@ -2,12 +2,40 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](de-ARCHITECTURE) · [العربية](de-ARCHITECTURE) · [Čeština](de-ARCHITECTURE) · Deutsch · [Español](de-ARCHITECTURE) · [فارسی](de-ARCHITECTURE) · [Français](de-ARCHITECTURE) · [हिन्दी](de-ARCHITECTURE) · [Bahasa Indonesia](de-ARCHITECTURE) · [Italiano](de-ARCHITECTURE) · [日本語](de-ARCHITECTURE) · [한국어](de-ARCHITECTURE) · [Nederlands](de-ARCHITECTURE) · [Polski](de-ARCHITECTURE) · [Português](de-ARCHITECTURE) · [Русский](de-ARCHITECTURE) · [Svenska](de-ARCHITECTURE) · [ไทย](de-ARCHITECTURE) · [Türkçe](de-ARCHITECTURE) · [Українська](de-ARCHITECTURE) · [Tiếng Việt](de-ARCHITECTURE) · [中文](de-ARCHITECTURE)
+
+---
+
 # Architektur
 
 COPG-VD ist ein Zygisk-Modul: eine kleine native Bibliothek (`libspoof.so`), die der Zygisk-Loader
 in Zygote und von dort in App-Prozesse injiziert. Alles, was es tut, ist, den Prozessen, die Sie
 anvisieren, eine gewählte Geräteidentität zu präsentieren. Es gibt keine App und, abgesehen vom
-optionalen Profilabruf, kein Netzwerk.
+optionalen Profil- und Update-Abruf, kein Netzwerk.
 
 ## Lebenszyklus
 

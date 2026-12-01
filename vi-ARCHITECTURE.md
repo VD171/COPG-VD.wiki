@@ -2,12 +2,40 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](vi-ARCHITECTURE) · [العربية](vi-ARCHITECTURE) · [Čeština](vi-ARCHITECTURE) · [Deutsch](vi-ARCHITECTURE) · [Español](vi-ARCHITECTURE) · [فارسی](vi-ARCHITECTURE) · [Français](vi-ARCHITECTURE) · [हिन्दी](vi-ARCHITECTURE) · [Bahasa Indonesia](vi-ARCHITECTURE) · [Italiano](vi-ARCHITECTURE) · [日本語](vi-ARCHITECTURE) · [한국어](vi-ARCHITECTURE) · [Nederlands](vi-ARCHITECTURE) · [Polski](vi-ARCHITECTURE) · [Português](vi-ARCHITECTURE) · [Русский](vi-ARCHITECTURE) · [Svenska](vi-ARCHITECTURE) · [ไทย](vi-ARCHITECTURE) · [Türkçe](vi-ARCHITECTURE) · [Українська](vi-ARCHITECTURE) · Tiếng Việt · [中文](vi-ARCHITECTURE)
+
+---
+
 # Kiến trúc
 
 COPG-VD là một mô-đun Zygisk: một thư viện native nhỏ (`libspoof.so`) mà trình nạp Zygisk
 tiêm vào zygote và, từ đó, vào các tiến trình ứng dụng. Tất cả những gì nó làm là trình bày
 một danh tính thiết bị được chọn cho các tiến trình bạn nhắm tới. Không có ứng dụng và,
-ngoài việc tải hồ sơ tùy chọn, không có mạng.
+ngoài việc tải hồ sơ và cập nhật tùy chọn, không có mạng.
 
 ## Vòng đời
 

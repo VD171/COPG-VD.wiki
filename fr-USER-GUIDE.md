@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](fr-USER-GUIDE) · [العربية](fr-USER-GUIDE) · [Čeština](fr-USER-GUIDE) · [Deutsch](fr-USER-GUIDE) · [Español](fr-USER-GUIDE) · [فارسی](fr-USER-GUIDE) · Français · [हिन्दी](fr-USER-GUIDE) · [Bahasa Indonesia](fr-USER-GUIDE) · [Italiano](fr-USER-GUIDE) · [日本語](fr-USER-GUIDE) · [한국어](fr-USER-GUIDE) · [Nederlands](fr-USER-GUIDE) · [Polski](fr-USER-GUIDE) · [Português](fr-USER-GUIDE) · [Русский](fr-USER-GUIDE) · [Svenska](fr-USER-GUIDE) · [ไทย](fr-USER-GUIDE) · [Türkçe](fr-USER-GUIDE) · [Українська](fr-USER-GUIDE) · [Tiếng Việt](fr-USER-GUIDE) · [中文](fr-USER-GUIDE)
+
+---
+
 # Guide de l'utilisateur
 
 COPG-VD réécrit l'empreinte (fingerprint) et le build de l'appareil pour que les applications
@@ -138,7 +166,7 @@ Optionnelle, mais la façon facile de tout piloter. Cinq onglets :
   au démarrage, et le rapport Diagnostics (un bouton pour lire et exporter tout ce qui est
   utile pour un rapport de bug).
 
-Elle ne fait aucune requête réseau, tout ce dont elle a besoin est livré dans le module.
+Tout ce dont elle a besoin est livré dans le module ; seules ses fonctions de mise à jour accèdent à Internet lorsque vous les utilisez.
 
 ## Dépannage
 

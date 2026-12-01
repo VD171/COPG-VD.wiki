@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](th-USER-GUIDE) · [العربية](th-USER-GUIDE) · [Čeština](th-USER-GUIDE) · [Deutsch](th-USER-GUIDE) · [Español](th-USER-GUIDE) · [فارسی](th-USER-GUIDE) · [Français](th-USER-GUIDE) · [हिन्दी](th-USER-GUIDE) · [Bahasa Indonesia](th-USER-GUIDE) · [Italiano](th-USER-GUIDE) · [日本語](th-USER-GUIDE) · [한국어](th-USER-GUIDE) · [Nederlands](th-USER-GUIDE) · [Polski](th-USER-GUIDE) · [Português](th-USER-GUIDE) · [Русский](th-USER-GUIDE) · [Svenska](th-USER-GUIDE) · ไทย · [Türkçe](th-USER-GUIDE) · [Українська](th-USER-GUIDE) · [Tiếng Việt](th-USER-GUIDE) · [中文](th-USER-GUIDE)
+
+---
+
 # คู่มือผู้ใช้
 
 COPG-VD เขียนทับลายนิ้วมือ (fingerprint) และ build ของอุปกรณ์ใหม่ เพื่อให้แอปที่คุณเลือกเห็นเป็น Pixel
@@ -131,7 +159,7 @@ Android version** (`COPG-VD-Settings.spoof_version`) ตัดสินว่า
   และรายงาน Diagnostics (ปุ่มเดียวเพื่ออ่านและส่งออกทุกอย่างที่มีประโยชน์สำหรับรายงาน
   บั๊ก)
 
-มันไม่ส่งคำร้องขอผ่านเครือข่าย ทุกอย่างที่มันต้องการมาพร้อมภายในโมดูล
+ทุกอย่างที่มันต้องการมาพร้อมภายในโมดูล เฉพาะฟังก์ชันอัปเดตเท่านั้นที่เชื่อมต่ออินเทอร์เน็ตเมื่อคุณใช้งาน
 
 ## การแก้ปัญหา
 

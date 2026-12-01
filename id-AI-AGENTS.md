@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](id-AI-AGENTS) · [العربية](id-AI-AGENTS) · [Čeština](id-AI-AGENTS) · [Deutsch](id-AI-AGENTS) · [Español](id-AI-AGENTS) · [فارسی](id-AI-AGENTS) · [Français](id-AI-AGENTS) · [हिन्दी](id-AI-AGENTS) · Bahasa Indonesia · [Italiano](id-AI-AGENTS) · [日本語](id-AI-AGENTS) · [한국어](id-AI-AGENTS) · [Nederlands](id-AI-AGENTS) · [Polski](id-AI-AGENTS) · [Português](id-AI-AGENTS) · [Русский](id-AI-AGENTS) · [Svenska](id-AI-AGENTS) · [ไทย](id-AI-AGENTS) · [Türkçe](id-AI-AGENTS) · [Українська](id-AI-AGENTS) · [Tiếng Việt](id-AI-AGENTS) · [中文](id-AI-AGENTS)
+
+---
+
 # Agen AI: permukaan kendali
 
 COPG-VD menyambut kontributor AI dan agen, dan seluruh modul dibangun untuk dikendalikan tanpa antarmuka,

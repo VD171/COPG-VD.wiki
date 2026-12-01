@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ko-USER-GUIDE) · [العربية](ko-USER-GUIDE) · [Čeština](ko-USER-GUIDE) · [Deutsch](ko-USER-GUIDE) · [Español](ko-USER-GUIDE) · [فارسی](ko-USER-GUIDE) · [Français](ko-USER-GUIDE) · [हिन्दी](ko-USER-GUIDE) · [Bahasa Indonesia](ko-USER-GUIDE) · [Italiano](ko-USER-GUIDE) · [日本語](ko-USER-GUIDE) · 한국어 · [Nederlands](ko-USER-GUIDE) · [Polski](ko-USER-GUIDE) · [Português](ko-USER-GUIDE) · [Русский](ko-USER-GUIDE) · [Svenska](ko-USER-GUIDE) · [ไทย](ko-USER-GUIDE) · [Türkçe](ko-USER-GUIDE) · [Українська](ko-USER-GUIDE) · [Tiếng Việt](ko-USER-GUIDE) · [中文](ko-USER-GUIDE)
+
+---
+
 # 사용자 가이드
 
 COPG-VD는 디바이스의 fingerprint와 build를 다시 작성하여 선택한 앱이 실제 디바이스 대신 Pixel을
@@ -120,7 +148,7 @@ config를 손으로 편집할 때마다 실행하세요.
 - **Tools**: Analyze, Check Update, Update Now, Backup / Restore, 부팅 자동 업데이트, 그리고
   Diagnostics 보고서(버그 보고서에 유용한 모든 것을 읽고 내보내는 하나의 버튼).
 
-네트워크 요청을 하지 않습니다, 필요한 모든 것이 모듈 안에 함께 제공됩니다.
+필요한 모든 것이 모듈 안에 함께 제공되며, 업데이트 기능만 사용할 때 인터넷에 접속합니다.
 
 ## 문제 해결
 
@@ -131,7 +159,7 @@ config를 손으로 편집할 때마다 실행하세요.
   `SECURITY_PATCH`가 `global_fields`에 있어 디바이스 전체에서 일관성을 유지하는지 확인하세요. Google
   Play services를 종료하여 다시 인증하도록 하세요.
 - **버전 스푸핑을 활성화한 후 전화기가 softloop합니다(v6.19 이전 버전에서).** 그것은 위의 Android 버전
-  함정입니다 - `spoof_version`을 `never`로 다시 설정하거나, v6.19 이상으로 업데이트하세요. v6.19 이상은
+  함정입니다, `spoof_version`을 `never`로 다시 설정하거나, v6.19 이상으로 업데이트하세요. v6.19 이상은
   모든 정책(Force 포함)에서 SDK를 실제 framework 값으로 제한하므로 이런 일이 발생할 수 없습니다.
 - **Magisk에서 WebUI가 열리지 않습니다.** [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) 또는 [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) 또는 [KsuWebUI-SN](https://github.com/dnascorpionofficial/KsuWebUI-SN/releases)을 사용하세요.
 

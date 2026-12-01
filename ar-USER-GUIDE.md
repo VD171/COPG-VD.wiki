@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ar-USER-GUIDE) · العربية · [Čeština](ar-USER-GUIDE) · [Deutsch](ar-USER-GUIDE) · [Español](ar-USER-GUIDE) · [فارسی](ar-USER-GUIDE) · [Français](ar-USER-GUIDE) · [हिन्दी](ar-USER-GUIDE) · [Bahasa Indonesia](ar-USER-GUIDE) · [Italiano](ar-USER-GUIDE) · [日本語](ar-USER-GUIDE) · [한국어](ar-USER-GUIDE) · [Nederlands](ar-USER-GUIDE) · [Polski](ar-USER-GUIDE) · [Português](ar-USER-GUIDE) · [Русский](ar-USER-GUIDE) · [Svenska](ar-USER-GUIDE) · [ไทย](ar-USER-GUIDE) · [Türkçe](ar-USER-GUIDE) · [Українська](ar-USER-GUIDE) · [Tiếng Việt](ar-USER-GUIDE) · [中文](ar-USER-GUIDE)
+
+---
+
 # دليل المستخدم
 
 يعيد COPG-VD كتابة بصمة الجهاز (fingerprint) والـ build بحيث ترى التطبيقات التي تختارها جهاز Pixel
@@ -131,7 +159,7 @@ Android version**‏ (`COPG-VD-Settings.spoof_version`) ما إذا كانت س�
   الإقلاع، وتقرير Diagnostics (زر واحد لقراءة وتصدير كل ما هو مفيد لتقرير
   خطأ).
 
-لا يُجري أي طلب شبكي؛ كل ما يحتاجه مرفق داخل الوحدة.
+كل ما يحتاجه مرفق داخل الوحدة؛ ولا تتصل بالإنترنت سوى ميزات التحديث فيه عندما تستخدمها.
 
 ## استكشاف الأخطاء وإصلاحها
 

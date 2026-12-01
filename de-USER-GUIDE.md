@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](de-USER-GUIDE) · [العربية](de-USER-GUIDE) · [Čeština](de-USER-GUIDE) · Deutsch · [Español](de-USER-GUIDE) · [فارسی](de-USER-GUIDE) · [Français](de-USER-GUIDE) · [हिन्दी](de-USER-GUIDE) · [Bahasa Indonesia](de-USER-GUIDE) · [Italiano](de-USER-GUIDE) · [日本語](de-USER-GUIDE) · [한국어](de-USER-GUIDE) · [Nederlands](de-USER-GUIDE) · [Polski](de-USER-GUIDE) · [Português](de-USER-GUIDE) · [Русский](de-USER-GUIDE) · [Svenska](de-USER-GUIDE) · [ไทย](de-USER-GUIDE) · [Türkçe](de-USER-GUIDE) · [Українська](de-USER-GUIDE) · [Tiếng Việt](de-USER-GUIDE) · [中文](de-USER-GUIDE)
+
+---
+
 # Benutzerhandbuch
 
 COPG-VD schreibt den Geräte-Fingerprint und den Build so um, dass die von dir gewählten Apps
@@ -131,7 +159,7 @@ Optional, aber der einfache Weg, alles zu steuern. Fünf Tabs:
 - **Tools**: Analyze, Check Update, Update Now, Backup / Restore, das Auto-Update beim Boot
   und der Diagnostics-Bericht (ein Knopf, um alles für einen Fehlerbericht Nützliche zu lesen und zu exportieren).
 
-Es stellt keine Netzwerkanfrage, alles, was es braucht, wird im Modul mitgeliefert.
+Alles, was es braucht, wird im Modul mitgeliefert; nur seine Update-Funktionen gehen ins Internet, wenn du sie nutzt.
 
 ## Fehlerbehebung
 

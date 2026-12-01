@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](zh-AI-AGENTS) · [العربية](zh-AI-AGENTS) · [Čeština](zh-AI-AGENTS) · [Deutsch](zh-AI-AGENTS) · [Español](zh-AI-AGENTS) · [فارسی](zh-AI-AGENTS) · [Français](zh-AI-AGENTS) · [हिन्दी](zh-AI-AGENTS) · [Bahasa Indonesia](zh-AI-AGENTS) · [Italiano](zh-AI-AGENTS) · [日本語](zh-AI-AGENTS) · [한국어](zh-AI-AGENTS) · [Nederlands](zh-AI-AGENTS) · [Polski](zh-AI-AGENTS) · [Português](zh-AI-AGENTS) · [Русский](zh-AI-AGENTS) · [Svenska](zh-AI-AGENTS) · [ไทย](zh-AI-AGENTS) · [Türkçe](zh-AI-AGENTS) · [Українська](zh-AI-AGENTS) · [Tiếng Việt](zh-AI-AGENTS) · 中文
+
+---
+
 # AI 智能体：控制面
 
 COPG-VD 欢迎 AI 和智能体贡献者，整个模块的构建就是为了无界面地驱动，而无需 scrape WebUI。存在两个面，以

@@ -2,12 +2,40 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](uk-ARCHITECTURE) · [العربية](uk-ARCHITECTURE) · [Čeština](uk-ARCHITECTURE) · [Deutsch](uk-ARCHITECTURE) · [Español](uk-ARCHITECTURE) · [فارسی](uk-ARCHITECTURE) · [Français](uk-ARCHITECTURE) · [हिन्दी](uk-ARCHITECTURE) · [Bahasa Indonesia](uk-ARCHITECTURE) · [Italiano](uk-ARCHITECTURE) · [日本語](uk-ARCHITECTURE) · [한국어](uk-ARCHITECTURE) · [Nederlands](uk-ARCHITECTURE) · [Polski](uk-ARCHITECTURE) · [Português](uk-ARCHITECTURE) · [Русский](uk-ARCHITECTURE) · [Svenska](uk-ARCHITECTURE) · [ไทย](uk-ARCHITECTURE) · [Türkçe](uk-ARCHITECTURE) · Українська · [Tiếng Việt](uk-ARCHITECTURE) · [中文](uk-ARCHITECTURE)
+
+---
+
 # Архітектура
 
 COPG-VD є модулем Zygisk: невелика нативна бібліотека (`libspoof.so`), яку завантажувач Zygisk
 впроваджує у zygote і, звідти, у процеси застосунків. Усе, що вона робить, подає
 вибрану ідентичність пристрою процесам, які ви націлюєте. Немає застосунку і, окрім
-необов'язкового завантаження профілю, немає мережі.
+необов'язкових завантажень профілю та оновлень, немає мережі.
 
 ## Життєвий цикл
 

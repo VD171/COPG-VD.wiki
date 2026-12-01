@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](vi-USER-GUIDE) · [العربية](vi-USER-GUIDE) · [Čeština](vi-USER-GUIDE) · [Deutsch](vi-USER-GUIDE) · [Español](vi-USER-GUIDE) · [فارسی](vi-USER-GUIDE) · [Français](vi-USER-GUIDE) · [हिन्दी](vi-USER-GUIDE) · [Bahasa Indonesia](vi-USER-GUIDE) · [Italiano](vi-USER-GUIDE) · [日本語](vi-USER-GUIDE) · [한국어](vi-USER-GUIDE) · [Nederlands](vi-USER-GUIDE) · [Polski](vi-USER-GUIDE) · [Português](vi-USER-GUIDE) · [Русский](vi-USER-GUIDE) · [Svenska](vi-USER-GUIDE) · [ไทย](vi-USER-GUIDE) · [Türkçe](vi-USER-GUIDE) · [Українська](vi-USER-GUIDE) · Tiếng Việt · [中文](vi-USER-GUIDE)
+
+---
+
 # Hướng dẫn sử dụng
 
 COPG-VD viết lại dấu vân tay (fingerprint) và build của thiết bị để các ứng dụng bạn chọn
@@ -135,7 +163,7 @@ Tùy chọn, nhưng là cách dễ dàng để điều khiển mọi thứ. Năm
 - **Tools**: Analyze, Check Update, Update Now, Backup / Restore, tự động cập nhật khi khởi
   động, và báo cáo Diagnostics (một nút để đọc và xuất mọi thứ hữu ích cho một báo cáo lỗi).
 
-Nó không thực hiện yêu cầu mạng nào, mọi thứ nó cần đều đi kèm bên trong mô-đun.
+Mọi thứ nó cần đều đi kèm bên trong mô-đun; chỉ các tính năng cập nhật của nó truy cập internet khi bạn sử dụng chúng.
 
 ## Khắc phục sự cố
 

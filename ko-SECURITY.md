@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ko-SECURITY) · [العربية](ko-SECURITY) · [Čeština](ko-SECURITY) · [Deutsch](ko-SECURITY) · [Español](ko-SECURITY) · [فارسی](ko-SECURITY) · [Français](ko-SECURITY) · [हिन्दी](ko-SECURITY) · [Bahasa Indonesia](ko-SECURITY) · [Italiano](ko-SECURITY) · [日本語](ko-SECURITY) · 한국어 · [Nederlands](ko-SECURITY) · [Polski](ko-SECURITY) · [Português](ko-SECURITY) · [Русский](ko-SECURITY) · [Svenska](ko-SECURITY) · [ไทย](ko-SECURITY) · [Türkçe](ko-SECURITY) · [Українська](ko-SECURITY) · [Tiếng Việt](ko-SECURITY) · [中文](ko-SECURITY)
+
+---
+
 # 보안 정책
 
 COPG-VD는 root로 실행되며 Zygisk를 통해 앱 프로세스에 주입됩니다. 우리는 보안을 진지하게

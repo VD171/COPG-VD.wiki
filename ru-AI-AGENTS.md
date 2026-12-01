@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ru-AI-AGENTS) · [العربية](ru-AI-AGENTS) · [Čeština](ru-AI-AGENTS) · [Deutsch](ru-AI-AGENTS) · [Español](ru-AI-AGENTS) · [فارسی](ru-AI-AGENTS) · [Français](ru-AI-AGENTS) · [हिन्दी](ru-AI-AGENTS) · [Bahasa Indonesia](ru-AI-AGENTS) · [Italiano](ru-AI-AGENTS) · [日本語](ru-AI-AGENTS) · [한국어](ru-AI-AGENTS) · [Nederlands](ru-AI-AGENTS) · [Polski](ru-AI-AGENTS) · [Português](ru-AI-AGENTS) · Русский · [Svenska](ru-AI-AGENTS) · [ไทย](ru-AI-AGENTS) · [Türkçe](ru-AI-AGENTS) · [Українська](ru-AI-AGENTS) · [Tiếng Việt](ru-AI-AGENTS) · [中文](ru-AI-AGENTS)
+
+---
+
 # ИИ-агенты: поверхность управления
 
 COPG-VD приветствует контрибьюторов-ИИ и агентов, и весь модуль построен так, чтобы им можно было управлять
@@ -9,7 +37,7 @@ COPG-VD приветствует контрибьюторов-ИИ и агент
 WebUI), использует обе:
 
 1. **Файл конфигурации** `/data/adb/COPG-VD/COPG-VD.json` - единственный источник истины. Каждое поле
-   профиля и каждая настройка живут здесь, чтение и запись этого файла - это то, как вы меняете то, что
+   профиля и каждая настройка живут здесь, чтение и запись этого файла, это то, как вы меняете то, что
    модуль подделывает.
 2. **Точка входа shell** `fingerprint-update.sh` - один скрипт со стабильными глаголами для проверки,
    применения и загрузки профилей.
@@ -25,7 +53,7 @@ WebUI), использует обе:
 - **Строки используют только двойные кавычки**, как в JSON.
 - **Каждое поле необязательно.** Поле, которое не предоставлено, пропускается, и сохраняется собственное
   значение ROM.
-- Ключи верхнего уровня, управляющие модулем, - это `scope_mode`, `scope_whitelist`, `scope_blacklist`,
+- Ключи верхнего уровня, управляющие модулем, это `scope_mode`, `scope_whitelist`, `scope_blacklist`,
   `motor_drm`, `drm_targets`, `global_fields`, `process_overrides`, объект `COPG-VD` (поля Build), список
   `COPG-VD-Delete` и объект `COPG-VD-Settings` (`resetprop`, `autoupdate`, `spoof_version`). [Справочник по
   конфигурации](ru-CONFIGURATION) описывает каждый из них.
@@ -46,7 +74,7 @@ WebUI), использует обе:
 sh /data/adb/modules/COPG-VD/fingerprint-update.sh <verb> [arg]
 ```
 
-Скрипт печатает строки, читаемые человеком, читаемые машиной начинаются с `status:`. Его код выхода - `0` при
+Скрипт печатает строки, читаемые человеком, читаемые машиной начинаются с `status:`. Его код выхода, `0` при
 успехе и ненулевой при сбое.
 
 | Глагол | Что делает | Типичный вывод |
@@ -60,7 +88,7 @@ sh /data/adb/modules/COPG-VD/fingerprint-update.sh <verb> [arg]
 | `migrate` | Разовая миграция конфигурации между версиями модуля. | `status: migrated` \| `status: nothing-to-migrate` |
 | `boot` | Автообновление раз за загрузку, предназначено для `service.sh`, не для интерактивного использования. | записывает `update.status` |
 
-Каждая загрузка проверяется перед использованием (единственный загрузчик на устройстве - busybox `wget`,
+Каждая загрузка проверяется перед использованием (единственный загрузчик на устройстве, busybox `wget`,
 который не умеет проверять TLS), а обновлятель профиля никогда не идёт назад: upstream-сборка старше
 установленной отклоняется. Индекс канала и каждый `.prop` несут отделённую подпись ed25519, которая
 проверяется до того, как содержимое будет прочитано.
@@ -82,7 +110,7 @@ sh /data/adb/modules/COPG-VD/fingerprint-update.sh <verb> [arg]
 - Никогда не ослабляйте настоящую защиту согласованности: SDK ограничен реальным фреймворком при любой
   политике, manufacturer остаётся в согласии с остальным профилем, а профиль другого устройства отклоняется.
   Это сделано намеренно и не должно обходиться.
-- Конфигурация - это поддерживаемая поверхность. Не скрапьте и не автоматизируйте саму WebUI.
+- Конфигурация, это поддерживаемая поверхность. Не скрапьте и не автоматизируйте саму WebUI.
 
 <!-- doc-footer -->
 

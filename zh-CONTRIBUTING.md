@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](zh-CONTRIBUTING) · [العربية](zh-CONTRIBUTING) · [Čeština](zh-CONTRIBUTING) · [Deutsch](zh-CONTRIBUTING) · [Español](zh-CONTRIBUTING) · [فارسی](zh-CONTRIBUTING) · [Français](zh-CONTRIBUTING) · [हिन्दी](zh-CONTRIBUTING) · [Bahasa Indonesia](zh-CONTRIBUTING) · [Italiano](zh-CONTRIBUTING) · [日本語](zh-CONTRIBUTING) · [한국어](zh-CONTRIBUTING) · [Nederlands](zh-CONTRIBUTING) · [Polski](zh-CONTRIBUTING) · [Português](zh-CONTRIBUTING) · [Русский](zh-CONTRIBUTING) · [Svenska](zh-CONTRIBUTING) · [ไทย](zh-CONTRIBUTING) · [Türkçe](zh-CONTRIBUTING) · [Українська](zh-CONTRIBUTING) · [Tiếng Việt](zh-CONTRIBUTING) · 中文
+
+---
+
 # 为 COPG-VD 做贡献
 
 感谢你的帮助！COPG-VD 的设计初衷就是易于贡献。本指南告诉你各部分的位置以及我们所遵循的少数

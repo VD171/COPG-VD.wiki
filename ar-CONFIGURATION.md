@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ar-CONFIGURATION) · العربية · [Čeština](ar-CONFIGURATION) · [Deutsch](ar-CONFIGURATION) · [Español](ar-CONFIGURATION) · [فارسی](ar-CONFIGURATION) · [Français](ar-CONFIGURATION) · [हिन्दी](ar-CONFIGURATION) · [Bahasa Indonesia](ar-CONFIGURATION) · [Italiano](ar-CONFIGURATION) · [日本語](ar-CONFIGURATION) · [한국어](ar-CONFIGURATION) · [Nederlands](ar-CONFIGURATION) · [Polski](ar-CONFIGURATION) · [Português](ar-CONFIGURATION) · [Русский](ar-CONFIGURATION) · [Svenska](ar-CONFIGURATION) · [ไทย](ar-CONFIGURATION) · [Türkçe](ar-CONFIGURATION) · [Українська](ar-CONFIGURATION) · [Tiếng Việt](ar-CONFIGURATION) · [中文](ar-CONFIGURATION)
+
+---
+
 # مرجع الإعداد
 
 تُدار الوحدة بأكملها بملف واحد: `/data/adb/COPG-VD/COPG-VD.json`. تكتبه الـ WebUI نيابةً

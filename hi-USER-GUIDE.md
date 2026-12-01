@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](hi-USER-GUIDE) · [العربية](hi-USER-GUIDE) · [Čeština](hi-USER-GUIDE) · [Deutsch](hi-USER-GUIDE) · [Español](hi-USER-GUIDE) · [فارسی](hi-USER-GUIDE) · [Français](hi-USER-GUIDE) · हिन्दी · [Bahasa Indonesia](hi-USER-GUIDE) · [Italiano](hi-USER-GUIDE) · [日本語](hi-USER-GUIDE) · [한국어](hi-USER-GUIDE) · [Nederlands](hi-USER-GUIDE) · [Polski](hi-USER-GUIDE) · [Português](hi-USER-GUIDE) · [Русский](hi-USER-GUIDE) · [Svenska](hi-USER-GUIDE) · [ไทย](hi-USER-GUIDE) · [Türkçe](hi-USER-GUIDE) · [Українська](hi-USER-GUIDE) · [Tiếng Việt](hi-USER-GUIDE) · [中文](hi-USER-GUIDE)
+
+---
+
 # उपयोगकर्ता गाइड
 
 COPG-VD डिवाइस fingerprint और build को फिर से लिखता है ताकि आपके द्वारा चुने गए ऐप्स आपके असली
@@ -131,7 +159,7 @@ WebUI में **Analyze** (या `fingerprint-update.sh analyze`) config क�
 - **Tools**: Analyze, Check Update, Update Now, Backup / Restore, boot पर स्वतः-अपडेट, और
   Diagnostics रिपोर्ट (एक बग रिपोर्ट के लिए उपयोगी हर चीज़ को पढ़ने और निर्यात करने के लिए एक बटन)।
 
-यह कोई नेटवर्क अनुरोध नहीं करता, इसे जो भी चाहिए वह मॉड्यूल के भीतर ही आता है।
+इसे जो भी चाहिए वह मॉड्यूल के भीतर ही आता है; केवल इसकी अपडेट सुविधाएँ ही इंटरनेट से संपर्क करती हैं, वह भी जब आप उनका उपयोग करते हैं।
 
 ## समस्या निवारण
 

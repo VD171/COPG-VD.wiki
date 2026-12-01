@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](fa-USER-GUIDE) · [العربية](fa-USER-GUIDE) · [Čeština](fa-USER-GUIDE) · [Deutsch](fa-USER-GUIDE) · [Español](fa-USER-GUIDE) · فارسی · [Français](fa-USER-GUIDE) · [हिन्दी](fa-USER-GUIDE) · [Bahasa Indonesia](fa-USER-GUIDE) · [Italiano](fa-USER-GUIDE) · [日本語](fa-USER-GUIDE) · [한국어](fa-USER-GUIDE) · [Nederlands](fa-USER-GUIDE) · [Polski](fa-USER-GUIDE) · [Português](fa-USER-GUIDE) · [Русский](fa-USER-GUIDE) · [Svenska](fa-USER-GUIDE) · [ไทย](fa-USER-GUIDE) · [Türkçe](fa-USER-GUIDE) · [Українська](fa-USER-GUIDE) · [Tiếng Việt](fa-USER-GUIDE) · [中文](fa-USER-GUIDE)
+
+---
+
 # راهنمای کاربر
 
 COPG-VD شناسه دستگاه (fingerprint) و build را بازنویسی می‌کند تا اپ‌هایی که انتخاب می‌کنید
@@ -131,7 +159,7 @@ Android version** (`COPG-VD-Settings.spoof_version`) تعیین می‌کند ک
 - **Tools**: Analyze، Check Update، Update Now، Backup / Restore، به‌روزرسانی خودکار هنگام
   boot، و گزارش Diagnostics (یک دکمه برای خواندن و صادر کردن هر چیز مفید برای یک گزارش باگ).
 
-هیچ درخواست شبکه‌ای نمی‌دهد؛ هر چیزی که نیاز دارد درون ماژول عرضه می‌شود.
+هر چیزی که نیاز دارد درون ماژول عرضه می‌شود؛ فقط قابلیت‌های به‌روزرسانی آن هنگام استفاده به اینترنت دسترسی دارند.
 
 ## عیب‌یابی
 

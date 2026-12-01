@@ -2,12 +2,40 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](pl-ARCHITECTURE) · [العربية](pl-ARCHITECTURE) · [Čeština](pl-ARCHITECTURE) · [Deutsch](pl-ARCHITECTURE) · [Español](pl-ARCHITECTURE) · [فارسی](pl-ARCHITECTURE) · [Français](pl-ARCHITECTURE) · [हिन्दी](pl-ARCHITECTURE) · [Bahasa Indonesia](pl-ARCHITECTURE) · [Italiano](pl-ARCHITECTURE) · [日本語](pl-ARCHITECTURE) · [한국어](pl-ARCHITECTURE) · [Nederlands](pl-ARCHITECTURE) · Polski · [Português](pl-ARCHITECTURE) · [Русский](pl-ARCHITECTURE) · [Svenska](pl-ARCHITECTURE) · [ไทย](pl-ARCHITECTURE) · [Türkçe](pl-ARCHITECTURE) · [Українська](pl-ARCHITECTURE) · [Tiếng Việt](pl-ARCHITECTURE) · [中文](pl-ARCHITECTURE)
+
+---
+
 # Architektura
 
 COPG-VD to moduł Zygisk: mała natywna biblioteka (`libspoof.so`), którą loader Zygisk
 wstrzykuje do zygote, a stamtąd do procesów aplikacji. Wszystko, co robi, to prezentowanie
 wybranej tożsamości urządzenia procesom, które wskażesz. Nie ma aplikacji i, poza
-opcjonalnym pobieraniem profilu, nie ma sieci.
+opcjonalnym pobieraniem profilu i aktualizacji, nie ma sieci.
 
 ## Cykl życia
 

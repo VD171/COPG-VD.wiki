@@ -2,6 +2,34 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](uk-USER-GUIDE) · [العربية](uk-USER-GUIDE) · [Čeština](uk-USER-GUIDE) · [Deutsch](uk-USER-GUIDE) · [Español](uk-USER-GUIDE) · [فارسی](uk-USER-GUIDE) · [Français](uk-USER-GUIDE) · [हिन्दी](uk-USER-GUIDE) · [Bahasa Indonesia](uk-USER-GUIDE) · [Italiano](uk-USER-GUIDE) · [日本語](uk-USER-GUIDE) · [한국어](uk-USER-GUIDE) · [Nederlands](uk-USER-GUIDE) · [Polski](uk-USER-GUIDE) · [Português](uk-USER-GUIDE) · [Русский](uk-USER-GUIDE) · [Svenska](uk-USER-GUIDE) · [ไทย](uk-USER-GUIDE) · [Türkçe](uk-USER-GUIDE) · Українська · [Tiếng Việt](uk-USER-GUIDE) · [中文](uk-USER-GUIDE)
+
+---
+
 # Посібник користувача
 
 COPG-VD переписує fingerprint і build пристрою, щоб вибрані вами застосунки бачили Pixel
@@ -131,7 +159,7 @@ Fingerprint старіє: Google ротує заводські образи, і 
   і звіт Діагностики (одна кнопка, щоб прочитати й експортувати все корисне для звіту про
   помилку).
 
-Він не виконує жодних мережевих запитів, усе, що йому потрібно, постачається всередині модуля.
+Усе, що йому потрібно, постачається всередині модуля; лише його функції оновлення звертаються до інтернету, коли ви ними користуєтеся.
 
 ## Усунення несправностей
 

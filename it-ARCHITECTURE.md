@@ -2,12 +2,40 @@
 
 ---
 
+<!--
+  ======================================================================
+   COPG-VD  ::  global device spoofer
+   Spoof your device fingerprint and build.
+
+   Copyright (C) 2026  AlirezaParsi & VD171 (Fork by VD171)
+   SPDX-License-Identifier: AGPL-3.0-or-later
+
+   Licensed under the GNU AGPL v3.0 or later. You may obtain a copy at
+   https://www.gnu.org/licenses/agpl-3.0.html
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/COPG-VD
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/COPG-VD.4807698/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](it-ARCHITECTURE) · [العربية](it-ARCHITECTURE) · [Čeština](it-ARCHITECTURE) · [Deutsch](it-ARCHITECTURE) · [Español](it-ARCHITECTURE) · [فارسی](it-ARCHITECTURE) · [Français](it-ARCHITECTURE) · [हिन्दी](it-ARCHITECTURE) · [Bahasa Indonesia](it-ARCHITECTURE) · Italiano · [日本語](it-ARCHITECTURE) · [한국어](it-ARCHITECTURE) · [Nederlands](it-ARCHITECTURE) · [Polski](it-ARCHITECTURE) · [Português](it-ARCHITECTURE) · [Русский](it-ARCHITECTURE) · [Svenska](it-ARCHITECTURE) · [ไทย](it-ARCHITECTURE) · [Türkçe](it-ARCHITECTURE) · [Українська](it-ARCHITECTURE) · [Tiếng Việt](it-ARCHITECTURE) · [中文](it-ARCHITECTURE)
+
+---
+
 # Architettura
 
 COPG-VD è un modulo Zygisk: una piccola libreria nativa (`libspoof.so`) che il loader Zygisk
 inietta nello zygote e, da lì, nei processi delle app. Tutto ciò che fa è presentare
 un'identità di dispositivo scelta ai processi che prendi di mira. Non c'è alcuna app e, a parte
-il fetch opzionale del profilo, nessuna rete.
+il fetch opzionale del profilo e degli aggiornamenti, nessuna rete.
 
 ## Ciclo di vita
 
