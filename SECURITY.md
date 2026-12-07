@@ -15,6 +15,7 @@
 
    Site           : https://vd171.ru
    Site           : https://vd.priv8.ru
+   Site           : https://vd171.github.io/VD-Modules/
    Source         : https://github.com/VD171/COPG-VD
    GitHub         : @VD171 https://github.com/VD171
    XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
@@ -39,6 +40,7 @@ seriously.
 
 - Site           : https://vd171.ru
 - Site           : https://vd.priv8.ru
+- Site           : https://vd171.github.io/VD-Modules/
 - Source         : https://github.com/VD171/COPG-VD
 - Issues         : https://github.com/VD171/COPG-VD/issues
 - GitHub         : [@VD171](https://github.com/VD171)
