@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](it-AI-AGENTS) · [العربية](it-AI-AGENTS) · [Čeština](it-AI-AGENTS) · [Deutsch](it-AI-AGENTS) · [Español](it-AI-AGENTS) · [فارسی](it-AI-AGENTS) · [Français](it-AI-AGENTS) · [हिन्दी](it-AI-AGENTS) · [Bahasa Indonesia](it-AI-AGENTS) · Italiano · [日本語](it-AI-AGENTS) · [한국어](it-AI-AGENTS) · [Nederlands](it-AI-AGENTS) · [Polski](it-AI-AGENTS) · [Português](it-AI-AGENTS) · [Русский](it-AI-AGENTS) · [Svenska](it-AI-AGENTS) · [ไทย](it-AI-AGENTS) · [Türkçe](it-AI-AGENTS) · [Українська](it-AI-AGENTS) · [Tiếng Việt](it-AI-AGENTS) · [中文](it-AI-AGENTS)
-
----
 
 # Agenti IA : la superficie di controllo
 

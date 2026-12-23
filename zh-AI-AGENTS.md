@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](zh-AI-AGENTS) · [العربية](zh-AI-AGENTS) · [Čeština](zh-AI-AGENTS) · [Deutsch](zh-AI-AGENTS) · [Español](zh-AI-AGENTS) · [فارسی](zh-AI-AGENTS) · [Français](zh-AI-AGENTS) · [हिन्दी](zh-AI-AGENTS) · [Bahasa Indonesia](zh-AI-AGENTS) · [Italiano](zh-AI-AGENTS) · [日本語](zh-AI-AGENTS) · [한국어](zh-AI-AGENTS) · [Nederlands](zh-AI-AGENTS) · [Polski](zh-AI-AGENTS) · [Português](zh-AI-AGENTS) · [Русский](zh-AI-AGENTS) · [Svenska](zh-AI-AGENTS) · [ไทย](zh-AI-AGENTS) · [Türkçe](zh-AI-AGENTS) · [Українська](zh-AI-AGENTS) · [Tiếng Việt](zh-AI-AGENTS) · 中文
-
----
 
 # AI 智能体：控制面
 

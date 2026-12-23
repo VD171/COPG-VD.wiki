@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](th-CONFIGURATION) · [العربية](th-CONFIGURATION) · [Čeština](th-CONFIGURATION) · [Deutsch](th-CONFIGURATION) · [Español](th-CONFIGURATION) · [فارسی](th-CONFIGURATION) · [Français](th-CONFIGURATION) · [हिन्दी](th-CONFIGURATION) · [Bahasa Indonesia](th-CONFIGURATION) · [Italiano](th-CONFIGURATION) · [日本語](th-CONFIGURATION) · [한국어](th-CONFIGURATION) · [Nederlands](th-CONFIGURATION) · [Polski](th-CONFIGURATION) · [Português](th-CONFIGURATION) · [Русский](th-CONFIGURATION) · [Svenska](th-CONFIGURATION) · ไทย · [Türkçe](th-CONFIGURATION) · [Українська](th-CONFIGURATION) · [Tiếng Việt](th-CONFIGURATION) · [中文](th-CONFIGURATION)
-
----
 
 # ข้อมูลอ้างอิงการตั้งค่า
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](zh-ARCHITECTURE) · [العربية](zh-ARCHITECTURE) · [Čeština](zh-ARCHITECTURE) · [Deutsch](zh-ARCHITECTURE) · [Español](zh-ARCHITECTURE) · [فارسی](zh-ARCHITECTURE) · [Français](zh-ARCHITECTURE) · [हिन्दी](zh-ARCHITECTURE) · [Bahasa Indonesia](zh-ARCHITECTURE) · [Italiano](zh-ARCHITECTURE) · [日本語](zh-ARCHITECTURE) · [한국어](zh-ARCHITECTURE) · [Nederlands](zh-ARCHITECTURE) · [Polski](zh-ARCHITECTURE) · [Português](zh-ARCHITECTURE) · [Русский](zh-ARCHITECTURE) · [Svenska](zh-ARCHITECTURE) · [ไทย](zh-ARCHITECTURE) · [Türkçe](zh-ARCHITECTURE) · [Українська](zh-ARCHITECTURE) · [Tiếng Việt](zh-ARCHITECTURE) · 中文
-
----
 
 # 架构
 

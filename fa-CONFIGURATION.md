@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-CONFIGURATION) · [العربية](fa-CONFIGURATION) · [Čeština](fa-CONFIGURATION) · [Deutsch](fa-CONFIGURATION) · [Español](fa-CONFIGURATION) · فارسی · [Français](fa-CONFIGURATION) · [हिन्दी](fa-CONFIGURATION) · [Bahasa Indonesia](fa-CONFIGURATION) · [Italiano](fa-CONFIGURATION) · [日本語](fa-CONFIGURATION) · [한국어](fa-CONFIGURATION) · [Nederlands](fa-CONFIGURATION) · [Polski](fa-CONFIGURATION) · [Português](fa-CONFIGURATION) · [Русский](fa-CONFIGURATION) · [Svenska](fa-CONFIGURATION) · [ไทย](fa-CONFIGURATION) · [Türkçe](fa-CONFIGURATION) · [Українська](fa-CONFIGURATION) · [Tiếng Việt](fa-CONFIGURATION) · [中文](fa-CONFIGURATION)
-
----
 
 # مرجع پیکربندی
 

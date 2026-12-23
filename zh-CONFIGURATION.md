@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](zh-CONFIGURATION) · [العربية](zh-CONFIGURATION) · [Čeština](zh-CONFIGURATION) · [Deutsch](zh-CONFIGURATION) · [Español](zh-CONFIGURATION) · [فارسی](zh-CONFIGURATION) · [Français](zh-CONFIGURATION) · [हिन्दी](zh-CONFIGURATION) · [Bahasa Indonesia](zh-CONFIGURATION) · [Italiano](zh-CONFIGURATION) · [日本語](zh-CONFIGURATION) · [한국어](zh-CONFIGURATION) · [Nederlands](zh-CONFIGURATION) · [Polski](zh-CONFIGURATION) · [Português](zh-CONFIGURATION) · [Русский](zh-CONFIGURATION) · [Svenska](zh-CONFIGURATION) · [ไทย](zh-CONFIGURATION) · [Türkçe](zh-CONFIGURATION) · [Українська](zh-CONFIGURATION) · [Tiếng Việt](zh-CONFIGURATION) · 中文
-
----
 
 # 配置参考
 

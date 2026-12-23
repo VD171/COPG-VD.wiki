@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ar-CONFIGURATION) · العربية · [Čeština](ar-CONFIGURATION) · [Deutsch](ar-CONFIGURATION) · [Español](ar-CONFIGURATION) · [فارسی](ar-CONFIGURATION) · [Français](ar-CONFIGURATION) · [हिन्दी](ar-CONFIGURATION) · [Bahasa Indonesia](ar-CONFIGURATION) · [Italiano](ar-CONFIGURATION) · [日本語](ar-CONFIGURATION) · [한국어](ar-CONFIGURATION) · [Nederlands](ar-CONFIGURATION) · [Polski](ar-CONFIGURATION) · [Português](ar-CONFIGURATION) · [Русский](ar-CONFIGURATION) · [Svenska](ar-CONFIGURATION) · [ไทย](ar-CONFIGURATION) · [Türkçe](ar-CONFIGURATION) · [Українська](ar-CONFIGURATION) · [Tiếng Việt](ar-CONFIGURATION) · [中文](ar-CONFIGURATION)
-
----
 
 # مرجع الإعداد
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](hi-CONFIGURATION) · [العربية](hi-CONFIGURATION) · [Čeština](hi-CONFIGURATION) · [Deutsch](hi-CONFIGURATION) · [Español](hi-CONFIGURATION) · [فارسی](hi-CONFIGURATION) · [Français](hi-CONFIGURATION) · हिन्दी · [Bahasa Indonesia](hi-CONFIGURATION) · [Italiano](hi-CONFIGURATION) · [日本語](hi-CONFIGURATION) · [한국어](hi-CONFIGURATION) · [Nederlands](hi-CONFIGURATION) · [Polski](hi-CONFIGURATION) · [Português](hi-CONFIGURATION) · [Русский](hi-CONFIGURATION) · [Svenska](hi-CONFIGURATION) · [ไทย](hi-CONFIGURATION) · [Türkçe](hi-CONFIGURATION) · [Українська](hi-CONFIGURATION) · [Tiếng Việt](hi-CONFIGURATION) · [中文](hi-CONFIGURATION)
-
----
 
 # कॉन्फ़िगरेशन संदर्भ
 

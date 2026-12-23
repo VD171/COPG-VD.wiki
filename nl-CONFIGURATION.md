@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](nl-CONFIGURATION) · [العربية](nl-CONFIGURATION) · [Čeština](nl-CONFIGURATION) · [Deutsch](nl-CONFIGURATION) · [Español](nl-CONFIGURATION) · [فارسی](nl-CONFIGURATION) · [Français](nl-CONFIGURATION) · [हिन्दी](nl-CONFIGURATION) · [Bahasa Indonesia](nl-CONFIGURATION) · [Italiano](nl-CONFIGURATION) · [日本語](nl-CONFIGURATION) · [한국어](nl-CONFIGURATION) · Nederlands · [Polski](nl-CONFIGURATION) · [Português](nl-CONFIGURATION) · [Русский](nl-CONFIGURATION) · [Svenska](nl-CONFIGURATION) · [ไทย](nl-CONFIGURATION) · [Türkçe](nl-CONFIGURATION) · [Українська](nl-CONFIGURATION) · [Tiếng Việt](nl-CONFIGURATION) · [中文](nl-CONFIGURATION)
-
----
 
 # Configuratiereferentie
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](id-CONFIGURATION) · [العربية](id-CONFIGURATION) · [Čeština](id-CONFIGURATION) · [Deutsch](id-CONFIGURATION) · [Español](id-CONFIGURATION) · [فارسی](id-CONFIGURATION) · [Français](id-CONFIGURATION) · [हिन्दी](id-CONFIGURATION) · Bahasa Indonesia · [Italiano](id-CONFIGURATION) · [日本語](id-CONFIGURATION) · [한국어](id-CONFIGURATION) · [Nederlands](id-CONFIGURATION) · [Polski](id-CONFIGURATION) · [Português](id-CONFIGURATION) · [Русский](id-CONFIGURATION) · [Svenska](id-CONFIGURATION) · [ไทย](id-CONFIGURATION) · [Türkçe](id-CONFIGURATION) · [Українська](id-CONFIGURATION) · [Tiếng Việt](id-CONFIGURATION) · [中文](id-CONFIGURATION)
-
----
 
 # Referensi konfigurasi
 

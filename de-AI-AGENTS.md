@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](de-AI-AGENTS) · [العربية](de-AI-AGENTS) · [Čeština](de-AI-AGENTS) · Deutsch · [Español](de-AI-AGENTS) · [فارسی](de-AI-AGENTS) · [Français](de-AI-AGENTS) · [हिन्दी](de-AI-AGENTS) · [Bahasa Indonesia](de-AI-AGENTS) · [Italiano](de-AI-AGENTS) · [日本語](de-AI-AGENTS) · [한국어](de-AI-AGENTS) · [Nederlands](de-AI-AGENTS) · [Polski](de-AI-AGENTS) · [Português](de-AI-AGENTS) · [Русский](de-AI-AGENTS) · [Svenska](de-AI-AGENTS) · [ไทย](de-AI-AGENTS) · [Türkçe](de-AI-AGENTS) · [Українська](de-AI-AGENTS) · [Tiếng Việt](de-AI-AGENTS) · [中文](de-AI-AGENTS)
-
----
 
 # KI-Agenten: die Steuerfläche
 

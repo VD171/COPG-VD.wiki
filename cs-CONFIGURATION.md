@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](cs-CONFIGURATION) · [العربية](cs-CONFIGURATION) · Čeština · [Deutsch](cs-CONFIGURATION) · [Español](cs-CONFIGURATION) · [فارسی](cs-CONFIGURATION) · [Français](cs-CONFIGURATION) · [हिन्दी](cs-CONFIGURATION) · [Bahasa Indonesia](cs-CONFIGURATION) · [Italiano](cs-CONFIGURATION) · [日本語](cs-CONFIGURATION) · [한국어](cs-CONFIGURATION) · [Nederlands](cs-CONFIGURATION) · [Polski](cs-CONFIGURATION) · [Português](cs-CONFIGURATION) · [Русский](cs-CONFIGURATION) · [Svenska](cs-CONFIGURATION) · [ไทย](cs-CONFIGURATION) · [Türkçe](cs-CONFIGURATION) · [Українська](cs-CONFIGURATION) · [Tiếng Việt](cs-CONFIGURATION) · [中文](cs-CONFIGURATION)
-
----
 
 # Referenční příručka konfigurace
 

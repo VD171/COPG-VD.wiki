@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](vi-USER-GUIDE) · [العربية](vi-USER-GUIDE) · [Čeština](vi-USER-GUIDE) · [Deutsch](vi-USER-GUIDE) · [Español](vi-USER-GUIDE) · [فارسی](vi-USER-GUIDE) · [Français](vi-USER-GUIDE) · [हिन्दी](vi-USER-GUIDE) · [Bahasa Indonesia](vi-USER-GUIDE) · [Italiano](vi-USER-GUIDE) · [日本語](vi-USER-GUIDE) · [한국어](vi-USER-GUIDE) · [Nederlands](vi-USER-GUIDE) · [Polski](vi-USER-GUIDE) · [Português](vi-USER-GUIDE) · [Русский](vi-USER-GUIDE) · [Svenska](vi-USER-GUIDE) · [ไทย](vi-USER-GUIDE) · [Türkçe](vi-USER-GUIDE) · [Українська](vi-USER-GUIDE) · Tiếng Việt · [中文](vi-USER-GUIDE)
-
----
 
 # Hướng dẫn sử dụng
 
@@ -49,7 +46,7 @@ trị, xem [CONFIGURATION.md](vi-CONFIGURATION), để biết cách nó hoạt �
    GooglePhotosUnlimited.
 
 Mở WebUI từ trình quản lý root của bạn để điều khiển mô-đun. Người dùng Magisk mở nó bằng
-[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) hoặc [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) hoặc [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-Store/releases). Mọi thứ cũng
+[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) hoặc [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) hoặc [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN/releases). Mọi thứ cũng
 có thể được chỉnh sửa trực tiếp trong `/data/adb/COPG-VD/COPG-VD.json`.
 
 ## Ai thấy sự giả mạo (phạm vi)
@@ -178,7 +175,7 @@ Mọi thứ nó cần đều đi kèm bên trong mô-đun. Chỉ các tính năn
 - **Điện thoại softloop sau khi bật giả mạo phiên bản (trên các phiên bản trước v6.19).** Đó là cái bẫy
   phiên bản Android ở trên: đặt `spoof_version` trở lại `never`, hoặc cập nhật lên v6.19+, bản này giới
   hạn SDK ở giá trị framework thực tế dưới mọi chính sách (bao gồm cả Force) nên điều này không thể xảy ra.
-- **WebUI không mở trên Magisk.** Dùng [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) hoặc [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) hoặc [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-Store/releases).
+- **WebUI không mở trên Magisk.** Dùng [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) hoặc [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) hoặc [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN/releases).
 
 <!-- doc-footer -->
 

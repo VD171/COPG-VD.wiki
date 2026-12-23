@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](uk-CONFIGURATION) · [العربية](uk-CONFIGURATION) · [Čeština](uk-CONFIGURATION) · [Deutsch](uk-CONFIGURATION) · [Español](uk-CONFIGURATION) · [فارسی](uk-CONFIGURATION) · [Français](uk-CONFIGURATION) · [हिन्दी](uk-CONFIGURATION) · [Bahasa Indonesia](uk-CONFIGURATION) · [Italiano](uk-CONFIGURATION) · [日本語](uk-CONFIGURATION) · [한국어](uk-CONFIGURATION) · [Nederlands](uk-CONFIGURATION) · [Polski](uk-CONFIGURATION) · [Português](uk-CONFIGURATION) · [Русский](uk-CONFIGURATION) · [Svenska](uk-CONFIGURATION) · [ไทย](uk-CONFIGURATION) · [Türkçe](uk-CONFIGURATION) · Українська · [Tiếng Việt](uk-CONFIGURATION) · [中文](uk-CONFIGURATION)
-
----
 
 # Довідник з конфігурації
 

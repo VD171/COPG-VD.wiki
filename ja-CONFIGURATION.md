@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-CONFIGURATION) · [العربية](ja-CONFIGURATION) · [Čeština](ja-CONFIGURATION) · [Deutsch](ja-CONFIGURATION) · [Español](ja-CONFIGURATION) · [فارسی](ja-CONFIGURATION) · [Français](ja-CONFIGURATION) · [हिन्दी](ja-CONFIGURATION) · [Bahasa Indonesia](ja-CONFIGURATION) · [Italiano](ja-CONFIGURATION) · 日本語 · [한국어](ja-CONFIGURATION) · [Nederlands](ja-CONFIGURATION) · [Polski](ja-CONFIGURATION) · [Português](ja-CONFIGURATION) · [Русский](ja-CONFIGURATION) · [Svenska](ja-CONFIGURATION) · [ไทย](ja-CONFIGURATION) · [Türkçe](ja-CONFIGURATION) · [Українська](ja-CONFIGURATION) · [Tiếng Việt](ja-CONFIGURATION) · [中文](ja-CONFIGURATION)
-
----
 
 # 設定リファレンス
 

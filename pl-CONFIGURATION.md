@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pl-CONFIGURATION) · [العربية](pl-CONFIGURATION) · [Čeština](pl-CONFIGURATION) · [Deutsch](pl-CONFIGURATION) · [Español](pl-CONFIGURATION) · [فارسی](pl-CONFIGURATION) · [Français](pl-CONFIGURATION) · [हिन्दी](pl-CONFIGURATION) · [Bahasa Indonesia](pl-CONFIGURATION) · [Italiano](pl-CONFIGURATION) · [日本語](pl-CONFIGURATION) · [한국어](pl-CONFIGURATION) · [Nederlands](pl-CONFIGURATION) · Polski · [Português](pl-CONFIGURATION) · [Русский](pl-CONFIGURATION) · [Svenska](pl-CONFIGURATION) · [ไทย](pl-CONFIGURATION) · [Türkçe](pl-CONFIGURATION) · [Українська](pl-CONFIGURATION) · [Tiếng Việt](pl-CONFIGURATION) · [中文](pl-CONFIGURATION)
-
----
 
 # Dokumentacja konfiguracji
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](tr-CONFIGURATION) · [العربية](tr-CONFIGURATION) · [Čeština](tr-CONFIGURATION) · [Deutsch](tr-CONFIGURATION) · [Español](tr-CONFIGURATION) · [فارسی](tr-CONFIGURATION) · [Français](tr-CONFIGURATION) · [हिन्दी](tr-CONFIGURATION) · [Bahasa Indonesia](tr-CONFIGURATION) · [Italiano](tr-CONFIGURATION) · [日本語](tr-CONFIGURATION) · [한국어](tr-CONFIGURATION) · [Nederlands](tr-CONFIGURATION) · [Polski](tr-CONFIGURATION) · [Português](tr-CONFIGURATION) · [Русский](tr-CONFIGURATION) · [Svenska](tr-CONFIGURATION) · [ไทย](tr-CONFIGURATION) · Türkçe · [Українська](tr-CONFIGURATION) · [Tiếng Việt](tr-CONFIGURATION) · [中文](tr-CONFIGURATION)
-
----
 
 # Yapılandırma referansı
 

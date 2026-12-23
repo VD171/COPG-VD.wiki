@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](sv-CONFIGURATION) · [العربية](sv-CONFIGURATION) · [Čeština](sv-CONFIGURATION) · [Deutsch](sv-CONFIGURATION) · [Español](sv-CONFIGURATION) · [فارسی](sv-CONFIGURATION) · [Français](sv-CONFIGURATION) · [हिन्दी](sv-CONFIGURATION) · [Bahasa Indonesia](sv-CONFIGURATION) · [Italiano](sv-CONFIGURATION) · [日本語](sv-CONFIGURATION) · [한국어](sv-CONFIGURATION) · [Nederlands](sv-CONFIGURATION) · [Polski](sv-CONFIGURATION) · [Português](sv-CONFIGURATION) · [Русский](sv-CONFIGURATION) · Svenska · [ไทย](sv-CONFIGURATION) · [Türkçe](sv-CONFIGURATION) · [Українська](sv-CONFIGURATION) · [Tiếng Việt](sv-CONFIGURATION) · [中文](sv-CONFIGURATION)
-
----
 
 # Konfigurationsreferens
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-AI-AGENTS) · [العربية](ja-AI-AGENTS) · [Čeština](ja-AI-AGENTS) · [Deutsch](ja-AI-AGENTS) · [Español](ja-AI-AGENTS) · [فارسی](ja-AI-AGENTS) · [Français](ja-AI-AGENTS) · [हिन्दी](ja-AI-AGENTS) · [Bahasa Indonesia](ja-AI-AGENTS) · [Italiano](ja-AI-AGENTS) · 日本語 · [한국어](ja-AI-AGENTS) · [Nederlands](ja-AI-AGENTS) · [Polski](ja-AI-AGENTS) · [Português](ja-AI-AGENTS) · [Русский](ja-AI-AGENTS) · [Svenska](ja-AI-AGENTS) · [ไทย](ja-AI-AGENTS) · [Türkçe](ja-AI-AGENTS) · [Українська](ja-AI-AGENTS) · [Tiếng Việt](ja-AI-AGENTS) · [中文](ja-AI-AGENTS)
-
----
 
 # AIエージェント: 制御サーフェス
 

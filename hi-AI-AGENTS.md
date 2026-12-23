@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](hi-AI-AGENTS) · [العربية](hi-AI-AGENTS) · [Čeština](hi-AI-AGENTS) · [Deutsch](hi-AI-AGENTS) · [Español](hi-AI-AGENTS) · [فارسی](hi-AI-AGENTS) · [Français](hi-AI-AGENTS) · हिन्दी · [Bahasa Indonesia](hi-AI-AGENTS) · [Italiano](hi-AI-AGENTS) · [日本語](hi-AI-AGENTS) · [한국어](hi-AI-AGENTS) · [Nederlands](hi-AI-AGENTS) · [Polski](hi-AI-AGENTS) · [Português](hi-AI-AGENTS) · [Русский](hi-AI-AGENTS) · [Svenska](hi-AI-AGENTS) · [ไทย](hi-AI-AGENTS) · [Türkçe](hi-AI-AGENTS) · [Українська](hi-AI-AGENTS) · [Tiếng Việt](hi-AI-AGENTS) · [中文](hi-AI-AGENTS)
-
----
 
 # एआई एजेंट: नियंत्रण सतह
 

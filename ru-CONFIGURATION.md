@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ru-CONFIGURATION) · [العربية](ru-CONFIGURATION) · [Čeština](ru-CONFIGURATION) · [Deutsch](ru-CONFIGURATION) · [Español](ru-CONFIGURATION) · [فارسی](ru-CONFIGURATION) · [Français](ru-CONFIGURATION) · [हिन्दी](ru-CONFIGURATION) · [Bahasa Indonesia](ru-CONFIGURATION) · [Italiano](ru-CONFIGURATION) · [日本語](ru-CONFIGURATION) · [한국어](ru-CONFIGURATION) · [Nederlands](ru-CONFIGURATION) · [Polski](ru-CONFIGURATION) · [Português](ru-CONFIGURATION) · Русский · [Svenska](ru-CONFIGURATION) · [ไทย](ru-CONFIGURATION) · [Türkçe](ru-CONFIGURATION) · [Українська](ru-CONFIGURATION) · [Tiếng Việt](ru-CONFIGURATION) · [中文](ru-CONFIGURATION)
-
----
 
 # Справочник по конфигурации
 

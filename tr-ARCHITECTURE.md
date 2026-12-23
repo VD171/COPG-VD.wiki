@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](tr-ARCHITECTURE) · [العربية](tr-ARCHITECTURE) · [Čeština](tr-ARCHITECTURE) · [Deutsch](tr-ARCHITECTURE) · [Español](tr-ARCHITECTURE) · [فارسی](tr-ARCHITECTURE) · [Français](tr-ARCHITECTURE) · [हिन्दी](tr-ARCHITECTURE) · [Bahasa Indonesia](tr-ARCHITECTURE) · [Italiano](tr-ARCHITECTURE) · [日本語](tr-ARCHITECTURE) · [한국어](tr-ARCHITECTURE) · [Nederlands](tr-ARCHITECTURE) · [Polski](tr-ARCHITECTURE) · [Português](tr-ARCHITECTURE) · [Русский](tr-ARCHITECTURE) · [Svenska](tr-ARCHITECTURE) · [ไทย](tr-ARCHITECTURE) · Türkçe · [Українська](tr-ARCHITECTURE) · [Tiếng Việt](tr-ARCHITECTURE) · [中文](tr-ARCHITECTURE)
-
----
 
 # Mimari
 

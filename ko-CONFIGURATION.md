@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-CONFIGURATION) · [العربية](ko-CONFIGURATION) · [Čeština](ko-CONFIGURATION) · [Deutsch](ko-CONFIGURATION) · [Español](ko-CONFIGURATION) · [فارسی](ko-CONFIGURATION) · [Français](ko-CONFIGURATION) · [हिन्दी](ko-CONFIGURATION) · [Bahasa Indonesia](ko-CONFIGURATION) · [Italiano](ko-CONFIGURATION) · [日本語](ko-CONFIGURATION) · 한국어 · [Nederlands](ko-CONFIGURATION) · [Polski](ko-CONFIGURATION) · [Português](ko-CONFIGURATION) · [Русский](ko-CONFIGURATION) · [Svenska](ko-CONFIGURATION) · [ไทย](ko-CONFIGURATION) · [Türkçe](ko-CONFIGURATION) · [Українська](ko-CONFIGURATION) · [Tiếng Việt](ko-CONFIGURATION) · [中文](ko-CONFIGURATION)
-
----
 
 # 설정 레퍼런스
 

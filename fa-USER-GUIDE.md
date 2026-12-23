@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-USER-GUIDE) · [العربية](fa-USER-GUIDE) · [Čeština](fa-USER-GUIDE) · [Deutsch](fa-USER-GUIDE) · [Español](fa-USER-GUIDE) · فارسی · [Français](fa-USER-GUIDE) · [हिन्दी](fa-USER-GUIDE) · [Bahasa Indonesia](fa-USER-GUIDE) · [Italiano](fa-USER-GUIDE) · [日本語](fa-USER-GUIDE) · [한국어](fa-USER-GUIDE) · [Nederlands](fa-USER-GUIDE) · [Polski](fa-USER-GUIDE) · [Português](fa-USER-GUIDE) · [Русский](fa-USER-GUIDE) · [Svenska](fa-USER-GUIDE) · [ไทย](fa-USER-GUIDE) · [Türkçe](fa-USER-GUIDE) · [Українська](fa-USER-GUIDE) · [Tiếng Việt](fa-USER-GUIDE) · [中文](fa-USER-GUIDE)
-
----
 
 # راهنمای کاربر
 
@@ -47,7 +44,7 @@ COPG-VD شناسه دستگاه (fingerprint) و build را بازنویسی م�
    GooglePhotosUnlimited ندارید.
 
 WebUI را از مدیر روت خود باز کنید تا ماژول را هدایت کنید. کاربران Magisk آن را با
-[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) یا [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) یا [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-Store/releases) باز می‌کنند. همه چیز
+[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) یا [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) یا [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN/releases) باز می‌کنند. همه چیز
 همچنین مستقیماً در `/data/adb/COPG-VD/COPG-VD.json` قابل ویرایش است.
 
 ## چه کسی spoof را می‌بیند (scope)
@@ -174,7 +171,7 @@ Android version** (`COPG-VD-Settings.spoof_version`) تعیین می‌کند ک
 - **تلفن پس از فعال کردن version spoofing دچار softloop می‌شود (در نسخه‌های پیش از v6.19).** این همان تله نسخه اندروید
   بالاست: `spoof_version` را به `never` برگردانید، یا به v6.19+ به‌روزرسانی کنید که SDK را در هر
   policy (از جمله Force) به مقدار framework واقعی محدود می‌کند تا این اتفاق نیفتد.
-- **WebUI روی Magisk باز نمی‌شود.** از [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) یا [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) یا [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-Store/releases) استفاده کنید.
+- **WebUI روی Magisk باز نمی‌شود.** از [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) یا [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) یا [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN/releases) استفاده کنید.
 
 <!-- doc-footer -->
 

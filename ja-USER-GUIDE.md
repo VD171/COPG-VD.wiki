@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-USER-GUIDE) · [العربية](ja-USER-GUIDE) · [Čeština](ja-USER-GUIDE) · [Deutsch](ja-USER-GUIDE) · [Español](ja-USER-GUIDE) · [فارسی](ja-USER-GUIDE) · [Français](ja-USER-GUIDE) · [हिन्दी](ja-USER-GUIDE) · [Bahasa Indonesia](ja-USER-GUIDE) · [Italiano](ja-USER-GUIDE) · 日本語 · [한국어](ja-USER-GUIDE) · [Nederlands](ja-USER-GUIDE) · [Polski](ja-USER-GUIDE) · [Português](ja-USER-GUIDE) · [Русский](ja-USER-GUIDE) · [Svenska](ja-USER-GUIDE) · [ไทย](ja-USER-GUIDE) · [Türkçe](ja-USER-GUIDE) · [Українська](ja-USER-GUIDE) · [Tiếng Việt](ja-USER-GUIDE) · [中文](ja-USER-GUIDE)
-
----
 
 # ユーザーガイド
 
@@ -47,7 +44,7 @@ Pixel を見せます。このガイドはインストールから動作する�
    GooglePhotosUnlimited は不要です。
 
 モジュールを操作するには、root マネージャーから WebUI を開きます。Magisk ユーザーは
-[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) または [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) または [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-Store/releases) で開きます。すべては
+[KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) または [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) または [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN/releases) で開きます。すべては
 `/data/adb/COPG-VD/COPG-VD.json` で直接編集することもできます。
 
 ## 誰がスプーフを見るか(スコープ)
@@ -171,7 +168,7 @@ config を手で編集するたびに実行してください。
 - **バージョンスプーフを有効にした後、電話が softloop する(v6.19 より前のバージョンで)。** それは上の Android
   バージョンの罠です: `spoof_version` を `never` に戻すか、v6.19 以降に更新してください。v6.19 以降は
   すべてのポリシー(Force を含む)で SDK が実際の framework の値に制限されるため、これは起こりません。
-- **Magisk で WebUI が開かない。** [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) または [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) または [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-Store/releases) を使ってください。
+- **Magisk で WebUI が開かない。** [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) または [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) または [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN/releases) を使ってください。
 
 <!-- doc-footer -->
 

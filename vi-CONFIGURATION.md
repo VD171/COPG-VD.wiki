@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](vi-CONFIGURATION) · [العربية](vi-CONFIGURATION) · [Čeština](vi-CONFIGURATION) · [Deutsch](vi-CONFIGURATION) · [Español](vi-CONFIGURATION) · [فارسی](vi-CONFIGURATION) · [Français](vi-CONFIGURATION) · [हिन्दी](vi-CONFIGURATION) · [Bahasa Indonesia](vi-CONFIGURATION) · [Italiano](vi-CONFIGURATION) · [日本語](vi-CONFIGURATION) · [한국어](vi-CONFIGURATION) · [Nederlands](vi-CONFIGURATION) · [Polski](vi-CONFIGURATION) · [Português](vi-CONFIGURATION) · [Русский](vi-CONFIGURATION) · [Svenska](vi-CONFIGURATION) · [ไทย](vi-CONFIGURATION) · [Türkçe](vi-CONFIGURATION) · [Українська](vi-CONFIGURATION) · Tiếng Việt · [中文](vi-CONFIGURATION)
-
----
 
 # Tham chiếu cấu hình
 

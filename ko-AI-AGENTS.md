@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-AI-AGENTS) · [العربية](ko-AI-AGENTS) · [Čeština](ko-AI-AGENTS) · [Deutsch](ko-AI-AGENTS) · [Español](ko-AI-AGENTS) · [فارسی](ko-AI-AGENTS) · [Français](ko-AI-AGENTS) · [हिन्दी](ko-AI-AGENTS) · [Bahasa Indonesia](ko-AI-AGENTS) · [Italiano](ko-AI-AGENTS) · [日本語](ko-AI-AGENTS) · 한국어 · [Nederlands](ko-AI-AGENTS) · [Polski](ko-AI-AGENTS) · [Português](ko-AI-AGENTS) · [Русский](ko-AI-AGENTS) · [Svenska](ko-AI-AGENTS) · [ไทย](ko-AI-AGENTS) · [Türkçe](ko-AI-AGENTS) · [Українська](ko-AI-AGENTS) · [Tiếng Việt](ko-AI-AGENTS) · [中文](ko-AI-AGENTS)
-
----
 
 # AI 에이전트: 제어 표면
 

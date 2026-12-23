@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](zh-CONTRIBUTING) · [العربية](zh-CONTRIBUTING) · [Čeština](zh-CONTRIBUTING) · [Deutsch](zh-CONTRIBUTING) · [Español](zh-CONTRIBUTING) · [فارسی](zh-CONTRIBUTING) · [Français](zh-CONTRIBUTING) · [हिन्दी](zh-CONTRIBUTING) · [Bahasa Indonesia](zh-CONTRIBUTING) · [Italiano](zh-CONTRIBUTING) · [日本語](zh-CONTRIBUTING) · [한국어](zh-CONTRIBUTING) · [Nederlands](zh-CONTRIBUTING) · [Polski](zh-CONTRIBUTING) · [Português](zh-CONTRIBUTING) · [Русский](zh-CONTRIBUTING) · [Svenska](zh-CONTRIBUTING) · [ไทย](zh-CONTRIBUTING) · [Türkçe](zh-CONTRIBUTING) · [Українська](zh-CONTRIBUTING) · [Tiếng Việt](zh-CONTRIBUTING) · 中文
-
----
 
 # 为 COPG-VD 做贡献
 

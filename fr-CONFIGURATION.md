@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fr-CONFIGURATION) · [العربية](fr-CONFIGURATION) · [Čeština](fr-CONFIGURATION) · [Deutsch](fr-CONFIGURATION) · [Español](fr-CONFIGURATION) · [فارسی](fr-CONFIGURATION) · Français · [हिन्दी](fr-CONFIGURATION) · [Bahasa Indonesia](fr-CONFIGURATION) · [Italiano](fr-CONFIGURATION) · [日本語](fr-CONFIGURATION) · [한국어](fr-CONFIGURATION) · [Nederlands](fr-CONFIGURATION) · [Polski](fr-CONFIGURATION) · [Português](fr-CONFIGURATION) · [Русский](fr-CONFIGURATION) · [Svenska](fr-CONFIGURATION) · [ไทย](fr-CONFIGURATION) · [Türkçe](fr-CONFIGURATION) · [Українська](fr-CONFIGURATION) · [Tiếng Việt](fr-CONFIGURATION) · [中文](fr-CONFIGURATION)
-
----
 
 # Référence de configuration
 

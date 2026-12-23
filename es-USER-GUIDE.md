@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](es-USER-GUIDE) · [العربية](es-USER-GUIDE) · [Čeština](es-USER-GUIDE) · [Deutsch](es-USER-GUIDE) · Español · [فارسی](es-USER-GUIDE) · [Français](es-USER-GUIDE) · [हिन्दी](es-USER-GUIDE) · [Bahasa Indonesia](es-USER-GUIDE) · [Italiano](es-USER-GUIDE) · [日本語](es-USER-GUIDE) · [한국어](es-USER-GUIDE) · [Nederlands](es-USER-GUIDE) · [Polski](es-USER-GUIDE) · [Português](es-USER-GUIDE) · [Русский](es-USER-GUIDE) · [Svenska](es-USER-GUIDE) · [ไทย](es-USER-GUIDE) · [Türkçe](es-USER-GUIDE) · [Українська](es-USER-GUIDE) · [Tiếng Việt](es-USER-GUIDE) · [中文](es-USER-GUIDE)
-
----
 
 # Guía del usuario
 
@@ -48,7 +45,7 @@ consulta [CONFIGURATION.md](es-CONFIGURATION), para saber cómo funciona por den
    GooglePhotosUnlimited.
 
 Abre la WebUI desde tu gestor de root para controlar el módulo. Los usuarios de Magisk la
-abren con [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) o [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) o [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-Store/releases). Todo
+abren con [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) o [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) o [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN/releases). Todo
 también puede editarse directamente en `/data/adb/COPG-VD/COPG-VD.json`.
 
 ## Quién ve el spoof (alcance)
@@ -182,7 +179,7 @@ Todo lo que necesita viene dentro del módulo. Solo sus funciones de actualizaci
 - **El teléfono entra en softloop tras activar el spoof de versión (en versiones anteriores a v6.19).** Esa es la trampa de la
   versión de Android de arriba: vuelve a poner `spoof_version` en `never`, o actualiza a v6.19+, que limita
   el SDK al valor del framework real en todas las políticas (Force incluido), de modo que esto no puede pasar.
-- **La WebUI no se abre en Magisk.** Usa [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) o [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) o [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-Store/releases).
+- **La WebUI no se abre en Magisk.** Usa [KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone/releases) o [WebUI-X Portable](https://github.com/MMRLApp/WebUI-X-Portable/releases) o [STingerLab-SN](https://github.com/dnascorpionofficial/STingerLab-SN/releases).
 
 <!-- doc-footer -->
 

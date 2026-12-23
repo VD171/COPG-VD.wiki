@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-AI-AGENTS) · [العربية](fa-AI-AGENTS) · [Čeština](fa-AI-AGENTS) · [Deutsch](fa-AI-AGENTS) · [Español](fa-AI-AGENTS) · فارسی · [Français](fa-AI-AGENTS) · [हिन्दी](fa-AI-AGENTS) · [Bahasa Indonesia](fa-AI-AGENTS) · [Italiano](fa-AI-AGENTS) · [日本語](fa-AI-AGENTS) · [한국어](fa-AI-AGENTS) · [Nederlands](fa-AI-AGENTS) · [Polski](fa-AI-AGENTS) · [Português](fa-AI-AGENTS) · [Русский](fa-AI-AGENTS) · [Svenska](fa-AI-AGENTS) · [ไทย](fa-AI-AGENTS) · [Türkçe](fa-AI-AGENTS) · [Українська](fa-AI-AGENTS) · [Tiếng Việt](fa-AI-AGENTS) · [中文](fa-AI-AGENTS)
-
----
 
 # عامل‌های هوش مصنوعی: سطح کنترل
 
